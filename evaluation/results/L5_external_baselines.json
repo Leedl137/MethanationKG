@@ -1,0 +1,245 @@
+{
+  "created": "2026-12-06T10:34:01",
+  "vlm_only_23papers": {
+    "n_papers": 23,
+    "vlm_only_direct": {
+      "records": 412,
+      "matched_catalysts": 78,
+      "total_gt_catalysts": 100,
+      "flagged_pct": 2.43,
+      "co2": {
+        "gt_points": 531,
+        "covered": 144,
+        "coverage_pct": 27.12,
+        "mae": 8.269,
+        "median_ae": 5.293,
+        "acc_5pp_pct": 46.53,
+        "spearman": 0.8946
+      },
+      "ch4": {
+        "gt_points": 531,
+        "covered": 131,
+        "coverage_pct": 24.67,
+        "mae": 7.319,
+        "median_ae": 2.087,
+        "acc_5pp_pct": 67.18,
+        "spearman": 0.5485
+      }
+    },
+    "methanationkg_d4_same_papers": {
+      "records": 7836,
+      "matched_catalysts": 99,
+      "total_gt_catalysts": 100,
+      "flagged_pct": 2.17,
+      "co2": {
+        "gt_points": 592,
+        "covered": 423,
+        "coverage_pct": 71.45,
+        "mae": 5.752,
+        "median_ae": 1.268,
+        "acc_5pp_pct": 75.89,
+        "spearman": 0.9039
+      },
+      "ch4": {
+        "gt_points": 592,
+        "covered": 496,
+        "coverage_pct": 83.78,
+        "mae": 11.352,
+        "median_ae": 1.671,
+        "acc_5pp_pct": 68.35,
+        "spearman": 0.5694
+      }
+    }
+  },
+  "deplot_20panels": {
+    "n_panels": 20,
+    "usable_panels": 10,
+    "usable_pct": 50.0,
+    "degenerate_loop_panels": 2,
+    "degenerate_pct": 10.0,
+    "total_valid_temp_rows": 74,
+    "elapsed_s": 757.4,
+    "cases": [
+      {
+        "panel": "p3_pg6_p0.png",
+        "n_table_rows": 9,
+        "valid_temp_rows": 7,
+        "distinct_temps": 7,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | Ni/Na-HNTs | NiMg0.5/Na-HNTs | NiMg1.0/Na-HNTs | NiMg1.5/Na-HNTs <0x0A> 250 | 9.1 | 25.1 | 36.0 | 33.6 <0x0A> 275 | 43.8 | 61.8 | 78.4 | 75.6 <0x0A> 300 | 82.3 | 95.4 | 97.6 | 98.3 <0x0A> 325 | 94.9 | "
+      },
+      {
+        "panel": "p13_pg5_p0.png",
+        "n_table_rows": 15,
+        "valid_temp_rows": 11,
+        "distinct_temps": 10,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | Conv. | Conv. of Ni/m-ZrO,<0x0A>Conv. | Sel. | Sel. of Ni/m-ZrO,<0x0A>Sel. | Equilibrium of Conv. | Équilibrium of Sel. <0x0A> 220 | 220 | 240 | 100 <0x0A> 220 | 240 | 280 | 100 <0x0A> 260 | 260 | 48.8"
+      },
+      {
+        "panel": "p16_pg10_p0.png",
+        "n_table_rows": 9,
+        "valid_temp_rows": 6,
+        "distinct_temps": 6,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | SCS_100_300<0x0A>SCS_175_300<0x0A>SCS_100_500<0x0A>SCS_175_500<0x0A>HT | Equilibrium <0x0A> 250 | 14 <0x0A> 300 | 83 <0x0A> 350 | 85 <0x0A> 400 | 82 <0x0A> 450 | 75 <0x0A> 650 | 74"
+      },
+      {
+        "panel": "p18_pg3_p0.png",
+        "n_table_rows": 7,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | Thermodynamics <0x0A> NIC602R | 0.003 <0x0A> NIC602R | 0.000 <0x0A> NIC602 | 0.000 <0x0A> NIC602 | 0.000 <0x0A> Thermodynamics | 0.000"
+      },
+      {
+        "panel": "p32_pg11_p0.png",
+        "n_table_rows": 9,
+        "valid_temp_rows": 7,
+        "distinct_temps": 7,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | CO, conversion | CH, yield | CO yield <0x0A> 300 | 68.71 | 27.00 | 3.68 <0x0A> 350 | 74.86 | 66.31 | 4.58 <0x0A> 400 | 93.87 | 87.05 | 5.55 <0x0A> 450 | 91.03 | 78.09 | 5.58 <0x0A> 500 | 64.33 | 52.03 "
+      },
+      {
+        "panel": "p41_pg2_p0.png",
+        "n_table_rows": 8,
+        "valid_temp_rows": 6,
+        "distinct_temps": 6,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | equilibrium | NiZrO | NiCe ZrO | NiCe ZrO | NiCe ZrO | NiCe ZrO | NiCeO <0x0A> 200 | 100 | 6 | 10 | 10 | 6 | 6 | 4 <0x0A> 250 | 90 | 63 | 70 | 67 | 63 | 67 | 55 <0x0A> 300 | 90 | 83 | 80 | 80 | 82 | 80"
+      },
+      {
+        "panel": "p42_pg7_p1.png",
+        "n_table_rows": 11,
+        "valid_temp_rows": 8,
+        "distinct_temps": 8,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | CO.<0x0A>2 | H<0xE2><0x82><0x81> | CO | CH <0x0A> 250 | 0.000 | 0.00 | 1.50 | 0.50 <0x0A> 300 | 0.000 | 0.00 | 1.50 | 0.00 <0x0A> 350 | 0.000 | 0.00 | 1.50 | 0.00 <0x0A> 400 | 0.000 | 0.00 | 3.00 | 0.0"
+      },
+      {
+        "panel": "p43_pg3_p1.png",
+        "n_table_rows": 7,
+        "valid_temp_rows": 5,
+        "distinct_temps": 1,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | equilibrium | LN-Z | LCN-Z | N-Z | NC-Z <0x0A> 200 | 100 | 0 | 1 | 0 | 100 <0x0A> 200 | 100 | 0 | 1 | 0 | 100 <0x0A> 200 | 100 | 20 | 10 | 1 | 100 <0x0A> 200 | 100 | 50 | 10 | 0 | 100 <0x0A> 200 | 100 "
+      },
+      {
+        "panel": "p53_pg6_p0.png",
+        "n_table_rows": 8,
+        "valid_temp_rows": 6,
+        "distinct_temps": 6,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A> CO<0xE2><0x82><0x82> Conversion (%) | Ni/SIO<0xE2><0x82><0x82> | 120Ni-<0xC5><0xBB>n/SiO<0xE2><0x82><0x82> | 80Ni-<0xC5><0xBB>n/SiO<0xE2><0x82><0x82> | 40Ni-<0xC5><0xBB>n/SiO<0xE2><0x82><0x82> <0x0A> 250 "
+      },
+      {
+        "panel": "p69_pg6_p1.png",
+        "n_table_rows": 64,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": true,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | c<0x0A>(B) <0x0A> a | 1 <0x0A> b | 2 <0x0A> c | 3 <0x0A> b | 4 <0x0A> c | 2 <0x0A> b | 1 <0x0A> c | 1 <0x0A> b | 3 <0x0A> c | 1 <0x0A> b | 1 <0x0A> c | 2 <0x0A> b | 1 <0x0A> c | 1 <0x0A> b | 1 <0x0A> c"
+      },
+      {
+        "panel": "p71_pg9_p0.png",
+        "n_table_rows": 7,
+        "valid_temp_rows": 5,
+        "distinct_temps": 5,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | St-ZNi | St-ZiCeNi | St-In-ZiCeNi | Im-ZrCeNi <0x0A> 250 | 6.3 | 17.0 | 14.3 | 12.0 <0x0A> 300 | 29.6 | 50.2 | 47.2 | 39.2 <0x0A> 350 | 55.2 | 70.6 | 67.3 | 60.1 <0x0A> 400 | 60.9 | 73.3 | 71.4 | 64.5 "
+      },
+      {
+        "panel": "p75_pg7_p0.png",
+        "n_table_rows": 11,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | CeO,-mp | Ni/CeO,-La,O-mp | Ni/CeO,-La,O-mp | Ni/CeO,-mp | Ni/CeO,-La,O-mp <0x0A> 1 | 1 | 1 | 1 | 1 | 1 | 1 <0x0A> 2 | 1 | 1 | 1 | 1 | 1 | 1 <0x0A> 3 | 1 | 1 | 1 | 1 | 1 | 1 <0x0A> 4 | 1 | 1 | 1 | 1 | "
+      },
+      {
+        "panel": "p83_pg14_p0.png",
+        "n_table_rows": 21,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": true,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | LaNio/DMSN | Lao, Ca, NiO,/DMSN | Lao, Sr, NiO,/DMSN | Lao, Bao, NiO,/DMSN <0x0A> (a) | 4 | 1 | 2 | 1 <0x0A> (a) | 4 | 1 | 3 | 1 <0x0A> (b) | 4 | 3 | 4 | 3 <0x0A> (c) | 4 | 4 | 13 | 3 <0x0A> (d) | 4 | "
+      },
+      {
+        "panel": "p87_pg8_p1.png",
+        "n_table_rows": 10,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | Ni/CeO, | Ni/CeO,-EDA <0x0A> 1 | 3.0 | 96.3 <0x0A> 2 | 13.0 | 84.2 <0x0A> 3 | 79.4 | 89.3 <0x0A> 4 | 83.2 | 92.3 <0x0A> 5 | 84.0 | 92.8 <0x0A> 6 | 84.0 | 92.5 <0x0A> 7 | 83.8 | 92.3 <0x0A> 8 | 83.6 | 9"
+      },
+      {
+        "panel": "p15_pg10_p0.png",
+        "n_table_rows": 8,
+        "valid_temp_rows": 6,
+        "distinct_temps": 6,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | Ni/ CSG | Ni/ PC | Ni/ MPC <0x0A> 200 | 98 | 0 | 0 <0x0A> 250 | 7 | 5 | 23 <0x0A> 300 | 46 | 32 | 70 <0x0A> 350 | 70 | 61 | 77 <0x0A> 400 | 71 | 66 | 73 <0x0A> 450 | 78 | 64 | 67"
+      },
+      {
+        "panel": "p20_pg11_p0.png",
+        "n_table_rows": 11,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE | (c) <0x0A> (c) | Ni/Ce | Ni/Sm-Ce | Ni/Pr-Ce | Ni/Mg-Ce <0x0A> (c) | 0.03 | 0.03 | 0.02 | 0.02 <0x0A> (c) | 1.33 | 1.33 | 1.33 | 0.02 <0x0A> (c) | 1.88 | 1.88 | 23.94 | 14.7 <0x0A> (c) | 1.88 | 2.02 | 54.34 | 43."
+      },
+      {
+        "panel": "p21_pg2_p0.png",
+        "n_table_rows": 7,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | Ni/mpCeO<0xE2><0x82><0x82> | Ni/CeO<0x0A>2 | Ni/CeO<0x0A>2 <0x0A> Equilibrium Conversion | 0.00 | 1 <0x0A> Equilibrium Conversion | 1.00 | 0.05 <0x0A> Ni/mpCeO | 1.41 | 1 <0x0A> Ni/mpCeO | 1.75 | 2.00"
+      },
+      {
+        "panel": "p22_pg4_p1.png",
+        "n_table_rows": 9,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE |  <0x0A>  | Ni/Ce | Ni/Pr5Ce | Ni/Pr10Ce | Ni/Pr20Ce | Ni/Pr50Ce <0x0A> (b) | 80.5 | 90.8 | 90.0 | 90.0 | 90.0 <0x0A> (c) | 90.2 | 82.3 | 85.6 | 85.6 | 90.0 <0x0A> Ni/Ce | 80.7 | 82.7 | 88.8 | 90.0 | 90.0 <0x0A> N"
+      },
+      {
+        "panel": "p24_pg5_p0.png",
+        "n_table_rows": 10,
+        "valid_temp_rows": 7,
+        "distinct_temps": 7,
+        "degenerate_loop": false,
+        "usable_curve_table": true,
+        "preview": "TITLE |  <0x0A>  | Ni/Ca | Ce | O | IMP<0x0A>% | Ni/Ba | Ce | Ni/Sr | Ni/Ca | Ce | Ni/Mg | Ce<0x0A>% | 360 | 64.1 | 49.5 | 72.2 | 60.2 | 64.1 | 61.7 <0x0A> 220 | 22.0 | 2.0 | 1.0 | 3.5 | 5.0 | 4.3 | 6.5 | 64.6 | 65.3 <0x"
+      },
+      {
+        "panel": "p30_pg4_p0.png",
+        "n_table_rows": 11,
+        "valid_temp_rows": 0,
+        "distinct_temps": 0,
+        "degenerate_loop": false,
+        "usable_curve_table": false,
+        "preview": "TITLE | (a) <0x0A>  | 10Ni | 1Ru10Ni | 1Pt10Ni | 1Rh10Ni | 1Pd10Ni | 1Ir10Ni <0x0A> (a) | 4.3 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 <0x0A> (a) | 4.2 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 <0x0A> (a) | 4.4 | 3.0 | 3.0 | 2.5 | "
+      }
+    ]
+  }
+}

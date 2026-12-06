@@ -1,0 +1,1080 @@
+{
+  "counts": {
+    "total_records": 43830,
+    "co2_or_ch4_performance_records": 34910,
+    "any_performance_records_incl_yield_co": 41172,
+    "co2_raw_curve_points": 21320,
+    "ch4_raw_curve_points": 15325,
+    "catalyst_groups": 1516
+  },
+  "shap": {
+    "n_records": 19919,
+    "n_papers": 93,
+    "pooled_r2": 0.7522,
+    "fold_r2s": [
+      0.6675,
+      0.8192,
+      0.7248,
+      0.7334,
+      0.8206
+    ],
+    "features": [
+      {
+        "feature": "temperature_c",
+        "label": "Reaction temperature (°C)",
+        "mean_abs_shap": 63.035,
+        "non_null_pct": 100.0
+      },
+      {
+        "feature": "ghsv_ml_g_h",
+        "label": "GHSV ($\\mathrm{mL\\,g^{-1}\\,h^{-1}}$)",
+        "mean_abs_shap": 1.572,
+        "non_null_pct": 12.7
+      },
+      {
+        "feature": "ni_loading_wt_pct",
+        "label": "Ni loading (wt%)",
+        "mean_abs_shap": 0.906,
+        "non_null_pct": 12.6
+      },
+      {
+        "feature": "ni_size_nm",
+        "label": "Ni particle size (nm)",
+        "mean_abs_shap": 0.508,
+        "non_null_pct": 11.5
+      },
+      {
+        "feature": "bet_surface_m2g",
+        "label": "BET area ($\\mathrm{m^2\\,g^{-1}}$)",
+        "mean_abs_shap": 0.465,
+        "non_null_pct": 12.1
+      },
+      {
+        "feature": "calcination_time_h",
+        "label": "Calcination time (h)",
+        "mean_abs_shap": 0.449,
+        "non_null_pct": 8.3
+      },
+      {
+        "feature": "reduction_temperature_c",
+        "label": "Reduction temp. (°C)",
+        "mean_abs_shap": 0.435,
+        "non_null_pct": 12.4
+      },
+      {
+        "feature": "promoter_1_content",
+        "label": "Promoter 1 content",
+        "mean_abs_shap": 0.348,
+        "non_null_pct": 4.6
+      },
+      {
+        "feature": "pore_size_nm",
+        "label": "Pore size (nm)",
+        "mean_abs_shap": 0.336,
+        "non_null_pct": 9.8
+      },
+      {
+        "feature": "calcination_temperature_c",
+        "label": "Calcination temp. (°C)",
+        "mean_abs_shap": 0.326,
+        "non_null_pct": 12.4
+      },
+      {
+        "feature": "dispersion_pct",
+        "label": "Ni dispersion (%)",
+        "mean_abs_shap": 0.313,
+        "non_null_pct": 9.1
+      },
+      {
+        "feature": "pore_volume_cm3g",
+        "label": "Pore volume ($\\mathrm{cm^3\\,g^{-1}}$)",
+        "mean_abs_shap": 0.302,
+        "non_null_pct": 10.6
+      },
+      {
+        "feature": "pressure_mpa",
+        "label": "Pressure (MPa)",
+        "mean_abs_shap": 0.271,
+        "non_null_pct": 12.4
+      },
+      {
+        "feature": "h2_co2_ratio",
+        "label": "$\\mathrm{H_2/CO_2}$ ratio",
+        "mean_abs_shap": 0.264,
+        "non_null_pct": 12.8
+      },
+      {
+        "feature": "s_enc",
+        "label": "Support class",
+        "mean_abs_shap": 0.259,
+        "non_null_pct": 8.4
+      },
+      {
+        "feature": "p_enc",
+        "label": "Preparation method",
+        "mean_abs_shap": 0.119,
+        "non_null_pct": 10.1
+      }
+    ]
+  },
+  "error_diagnostics": {
+    "co2": {
+      "n_points": 2251,
+      "mae_all": 6.369,
+      "mae_trimmed_le20": 3.201,
+      "median_ae": 1.5,
+      "p90_ae": 18.03,
+      "p95_ae": 31.416,
+      "buckets": {
+        "<=2pp": 1290,
+        "2-5pp": 329,
+        "5-10pp": 236,
+        "10-20pp": 196,
+        ">20pp": 200
+      },
+      "n_gt20": 200,
+      "pct_gt20": 8.88,
+      "tail_share_of_total_ae_pct": 54.2,
+      "gt20_overestimate": 137,
+      "gt20_underestimate": 63,
+      "gt20_unique_papers": 52,
+      "gt20_top10_share_pct": 49.5,
+      "gt20_top10_papers": [
+        [
+          "32",
+          21
+        ],
+        [
+          "77",
+          16
+        ],
+        [
+          "9",
+          10
+        ],
+        [
+          "58",
+          10
+        ],
+        [
+          "63",
+          9
+        ],
+        [
+          "61",
+          8
+        ],
+        [
+          "46",
+          7
+        ],
+        [
+          "1",
+          6
+        ],
+        [
+          "68",
+          6
+        ],
+        [
+          "81",
+          6
+        ]
+      ]
+    },
+    "ch4": {
+      "n_points": 2100,
+      "mae_all": 8.531,
+      "mae_trimmed_le20": 3.024,
+      "median_ae": 1.603,
+      "p90_ae": 25.538,
+      "p95_ae": 48.915,
+      "buckets": {
+        "<=2pp": 1169,
+        "2-5pp": 315,
+        "5-10pp": 193,
+        "10-20pp": 170,
+        ">20pp": 253
+      },
+      "n_gt20": 253,
+      "pct_gt20": 12.05,
+      "tail_share_of_total_ae_pct": 68.8,
+      "gt20_overestimate": 43,
+      "gt20_underestimate": 210,
+      "gt20_unique_papers": 42,
+      "gt20_top10_share_pct": 59.3,
+      "gt20_top10_papers": [
+        [
+          "77",
+          26
+        ],
+        [
+          "84",
+          20
+        ],
+        [
+          "6",
+          17
+        ],
+        [
+          "37",
+          17
+        ],
+        [
+          "31",
+          14
+        ],
+        [
+          "12",
+          13
+        ],
+        [
+          "7",
+          13
+        ],
+        [
+          "1",
+          12
+        ],
+        [
+          "82",
+          9
+        ],
+        [
+          "60",
+          9
+        ]
+      ]
+    }
+  },
+  "corpus_92": [
+    {
+      "paper_id": 1,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2024.07.302",
+      "gt_records": 32,
+      "d4_records": 366
+    },
+    {
+      "paper_id": 2,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Angew.Chem. Int.Ed.2024,63,e202317669",
+      "doi": "10.1002/anie.202317669",
+      "gt_records": 7,
+      "d4_records": 109
+    },
+    {
+      "paper_id": 3,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2024.06.284",
+      "gt_records": 28,
+      "d4_records": 304
+    },
+    {
+      "paper_id": 4,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2024.04.060",
+      "gt_records": 26,
+      "d4_records": 231
+    },
+    {
+      "paper_id": 5,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2024.149471",
+      "gt_records": 50,
+      "d4_records": 297
+    },
+    {
+      "paper_id": 6,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Journal of CO2 Utilization",
+      "doi": "10.1016/j.jcou.2024.102678",
+      "gt_records": 28,
+      "d4_records": 213
+    },
+    {
+      "paper_id": 7,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Environmental Chemical Engineering",
+      "doi": "10.1016/j.jece.2023.110331",
+      "gt_records": 42,
+      "d4_records": 907
+    },
+    {
+      "paper_id": 8,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Catalysis",
+      "doi": "10.1016/j.jcat.2023.115129",
+      "gt_records": 44,
+      "d4_records": 727
+    },
+    {
+      "paper_id": 9,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Materials Today",
+      "doi": "10.1016/j.apmt.2022.101577",
+      "gt_records": 75,
+      "d4_records": 745
+    },
+    {
+      "paper_id": 10,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2022.127309",
+      "gt_records": 12,
+      "d4_records": 222
+    },
+    {
+      "paper_id": 11,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2022.121500",
+      "gt_records": 44,
+      "d4_records": 454
+    },
+    {
+      "paper_id": 12,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2022.126369",
+      "gt_records": 21,
+      "d4_records": 159
+    },
+    {
+      "paper_id": 13,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2022.137031",
+      "gt_records": 14,
+      "d4_records": 38
+    },
+    {
+      "paper_id": 14,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "International journal of hydrogen energy",
+      "doi": "10.1016/j.ijhydene.2022.10.054",
+      "gt_records": 24,
+      "d4_records": 696
+    },
+    {
+      "paper_id": 15,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2022.121836",
+      "gt_records": 15,
+      "d4_records": 900
+    },
+    {
+      "paper_id": 16,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of CO2 Utilization",
+      "doi": "10.1016/j.jcou.2022.101983",
+      "gt_records": 25,
+      "d4_records": 123
+    },
+    {
+      "paper_id": 17,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2021.121388",
+      "gt_records": 31,
+      "d4_records": 420
+    },
+    {
+      "paper_id": 18,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2020.119581",
+      "gt_records": 14,
+      "d4_records": 107
+    },
+    {
+      "paper_id": 19,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Ind. Eng. Chem. Res. 2021, 60, 12235−12243",
+      "doi": "10.1021/acs.iecr.1c01953",
+      "gt_records": 10,
+      "d4_records": 177
+    },
+    {
+      "paper_id": 20,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2020.119562",
+      "gt_records": 28,
+      "d4_records": 561
+    },
+    {
+      "paper_id": 21,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental297",
+      "doi": "10.1016/j.apcatb.2021.120454",
+      "gt_records": 16,
+      "d4_records": 84
+    },
+    {
+      "paper_id": 22,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Energy Chemistry",
+      "doi": "10.1016/j.jechem.2022.04.003",
+      "gt_records": 18,
+      "d4_records": 660
+    },
+    {
+      "paper_id": 23,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2021.120206",
+      "gt_records": 32,
+      "d4_records": 394
+    },
+    {
+      "paper_id": 24,
+      "year": 2020,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of CO2 Utilization",
+      "doi": "10.1016/j.jcou.2020.01.016",
+      "gt_records": 72,
+      "d4_records": 557
+    },
+    {
+      "paper_id": 25,
+      "year": 2020,
+      "split": "Pre-2024 Train",
+      "journal": "Waste Management",
+      "doi": "10.1016/j.wasman.2020.04.014",
+      "gt_records": 18,
+      "d4_records": 37
+    },
+    {
+      "paper_id": 26,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2019.03.217",
+      "gt_records": 24,
+      "d4_records": 871
+    },
+    {
+      "paper_id": 27,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "ACS Sustainable Chem. Eng. 2019, 7, 14647−146",
+      "doi": "10.1021/acssuschemeng.9b02563",
+      "gt_records": 56,
+      "d4_records": 457
+    },
+    {
+      "paper_id": 28,
+      "year": 2018,
+      "split": "Pre-2024 Train",
+      "journal": "International Journal of Hydrogen Energy43",
+      "doi": "10.1016/j.ijhydene.2017.12.082",
+      "gt_records": 30,
+      "d4_records": 596
+    },
+    {
+      "paper_id": 29,
+      "year": 2016,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of CO2 Utilization",
+      "doi": "10.1016/j.jcou.2016.07.010",
+      "gt_records": 36,
+      "d4_records": 938
+    },
+    {
+      "paper_id": 30,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2023.158945",
+      "gt_records": 48,
+      "d4_records": 426
+    },
+    {
+      "paper_id": 31,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "International Journal of Hydrogen Energy48",
+      "doi": "10.1016/j.ijhydene.2022.11.011",
+      "gt_records": 36,
+      "d4_records": 517
+    },
+    {
+      "paper_id": 32,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2019.115654",
+      "gt_records": 102,
+      "d4_records": 2312
+    },
+    {
+      "paper_id": 33,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2018.11.024",
+      "gt_records": 16,
+      "d4_records": 296
+    },
+    {
+      "paper_id": 34,
+      "year": 2015,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Natural Gas Science and Engineerin",
+      "doi": "10.1016/j.jngse.2015.09.066",
+      "gt_records": 33,
+      "d4_records": 979
+    },
+    {
+      "paper_id": 35,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2020.119564",
+      "gt_records": 40,
+      "d4_records": 336
+    },
+    {
+      "paper_id": 36,
+      "year": 2014,
+      "split": "Pre-2024 Train",
+      "journal": "RSC Adv., 2014,4, 64617-64624",
+      "doi": "10.1039/C4RA12861C",
+      "gt_records": 20,
+      "d4_records": 389
+    },
+    {
+      "paper_id": 37,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "Catalysts 2019, 9, 375",
+      "doi": "10.3390/catal9040375",
+      "gt_records": 28,
+      "d4_records": 959
+    },
+    {
+      "paper_id": 38,
+      "year": 2020,
+      "split": "Pre-2024 Train",
+      "journal": "ACS Sustainable Chem. Eng. 2020, 8, 6753−6766",
+      "doi": "10.1021/acssuschemeng.0c01148",
+      "gt_records": 12,
+      "d4_records": 1054
+    },
+    {
+      "paper_id": 39,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Molecules 2021, 26, 6506.",
+      "doi": "10.3390/molecules26216506",
+      "gt_records": 20,
+      "d4_records": 152
+    },
+    {
+      "paper_id": 40,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Fuel317",
+      "doi": "10.1016/j.fuel.2021.122829",
+      "gt_records": 24,
+      "d4_records": 146
+    },
+    {
+      "paper_id": 41,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "ChemistrySelect2022,7,e202200113",
+      "doi": "10.1002/slct.202200113",
+      "gt_records": 30,
+      "d4_records": 346
+    },
+    {
+      "paper_id": 42,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "International Journal of Hydrogen Energy44",
+      "doi": "10.1016/j.ijhydene.2019.02.129",
+      "gt_records": 28,
+      "d4_records": 2492
+    },
+    {
+      "paper_id": 43,
+      "year": 2020,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Energy Chemistry",
+      "doi": "10.1016/j.jechem.2019.08.024",
+      "gt_records": 28,
+      "d4_records": 102
+    },
+    {
+      "paper_id": 44,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Environmental Chemical Engineering",
+      "doi": "10.1016/j.jece.2023.109538",
+      "gt_records": 27,
+      "d4_records": 389
+    },
+    {
+      "paper_id": 45,
+      "year": 2020,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of the Energy Institute",
+      "doi": "10.1016/j.joei.2019.05.009",
+      "gt_records": 89,
+      "d4_records": 1188
+    },
+    {
+      "paper_id": 46,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Catalysts 2021, 11, 443",
+      "doi": "10.3390/catal11040443",
+      "gt_records": 48,
+      "d4_records": 380
+    },
+    {
+      "paper_id": 47,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Industrial and Engineering Chemist",
+      "doi": "10.1016/j.jiec.2021.05.026",
+      "gt_records": 56,
+      "d4_records": 905
+    },
+    {
+      "paper_id": 48,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Catalysis Communications",
+      "doi": "10.1016/j.catcom.2022.106437",
+      "gt_records": 16,
+      "d4_records": 7
+    },
+    {
+      "paper_id": 49,
+      "year": 2018,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis A General",
+      "doi": "10.1016/j.apcata.2017.10.012",
+      "gt_records": 55,
+      "d4_records": 523
+    },
+    {
+      "paper_id": 50,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "ACSAppl.NanoMater.2024,7,2190−2199",
+      "doi": "10.1021/acsanm.3c05492",
+      "gt_records": 5,
+      "d4_records": 625
+    },
+    {
+      "paper_id": 51,
+      "year": 2018,
+      "split": "Pre-2024 Train",
+      "journal": "Energy Fuels 2018, 32, 3681−3689",
+      "doi": "10.1021/acs.energyfuels.7b03826",
+      "gt_records": 24,
+      "d4_records": 496
+    },
+    {
+      "paper_id": 52,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Energy Technol. 2023, 11, 2201526",
+      "doi": "10.1002/ente.202201526",
+      "gt_records": 25,
+      "d4_records": 405
+    },
+    {
+      "paper_id": 53,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "EnergyFuels2023,37,3865−3874",
+      "doi": "10.1021/acs.energyfuels.2c03701",
+      "gt_records": 20,
+      "d4_records": 326
+    },
+    {
+      "paper_id": 54,
+      "year": 2018,
+      "split": "Pre-2024 Train",
+      "journal": "Nanoscale, 2018, 10, 14207-14219",
+      "doi": "10.1039/C8NR03882A",
+      "gt_records": 45,
+      "d4_records": 177
+    },
+    {
+      "paper_id": 55,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Ind.Eng.Chem.Res.2024,63,17103−17111",
+      "doi": "10.1021/acs.iecr.4c02490",
+      "gt_records": 20,
+      "d4_records": 343
+    },
+    {
+      "paper_id": 56,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "ACS SustainableChem.Eng.2024,12,14771−14783",
+      "doi": "10.1021/acssuschemeng.4c05125",
+      "gt_records": 20,
+      "d4_records": 282
+    },
+    {
+      "paper_id": 57,
+      "year": 2025,
+      "split": "Unassigned",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2024.133137",
+      "gt_records": 10,
+      "d4_records": 158
+    },
+    {
+      "paper_id": 58,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-024-73848-0",
+      "gt_records": 72,
+      "d4_records": 626
+    },
+    {
+      "paper_id": 59,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-023-31958-1",
+      "gt_records": 28,
+      "d4_records": 381
+    },
+    {
+      "paper_id": 60,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "ACS Catal.2022,12,10587−10602",
+      "doi": "10.1021/acscatal.2c02535",
+      "gt_records": 21,
+      "d4_records": 290
+    },
+    {
+      "paper_id": 61,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2024.152937",
+      "gt_records": 54,
+      "d4_records": 160
+    },
+    {
+      "paper_id": 62,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2024.155784",
+      "gt_records": 70,
+      "d4_records": 140
+    },
+    {
+      "paper_id": 63,
+      "year": 2021,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Energy Chemistry",
+      "doi": "10.1016/j.jechem.2020.11.011",
+      "gt_records": 28,
+      "d4_records": 261
+    },
+    {
+      "paper_id": 64,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "ChemSusChem2025,18,e202401514",
+      "doi": "10.1002/cssc.202401514",
+      "gt_records": 12,
+      "d4_records": 30
+    },
+    {
+      "paper_id": 65,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2024.131998",
+      "gt_records": 44,
+      "d4_records": 356
+    },
+    {
+      "paper_id": 66,
+      "year": 2022,
+      "split": "Pre-2024 Train",
+      "journal": "Applied Catalysis B Environmental",
+      "doi": "10.1016/j.apcatb.2022.121715",
+      "gt_records": 45,
+      "d4_records": 566
+    },
+    {
+      "paper_id": 67,
+      "year": 2019,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of CO2 Utilization",
+      "doi": "10.1016/j.jcou.2019.08.020",
+      "gt_records": 30,
+      "d4_records": 506
+    },
+    {
+      "paper_id": 68,
+      "year": 2020,
+      "split": "Pre-2024 Train",
+      "journal": "Inorg.Chem.2020,59,5781−5790",
+      "doi": "10.1021/acs.inorgchem.0c00600",
+      "gt_records": 12,
+      "d4_records": 88
+    },
+    {
+      "paper_id": 69,
+      "year": 2017,
+      "split": "Pre-2024 Train",
+      "journal": "Chemical Journal of Chinese Universities 2017",
+      "doi": "10.7503/cjcu20170348",
+      "gt_records": 21,
+      "d4_records": 465
+    },
+    {
+      "paper_id": 70,
+      "year": 2025,
+      "split": "Unassigned",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2024.133034",
+      "gt_records": 22,
+      "d4_records": 562
+    },
+    {
+      "paper_id": 71,
+      "year": 2025,
+      "split": "Unassigned",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2024.132962",
+      "gt_records": 20,
+      "d4_records": 333
+    },
+    {
+      "paper_id": 72,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "J. Mater. Chem. A, 2024, 12, 26820-26832",
+      "doi": "10.1039/d4ta04231j",
+      "gt_records": 25,
+      "d4_records": 216
+    },
+    {
+      "paper_id": 73,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Journal of Catalysis",
+      "doi": "10.1016/j.jcat.2024.115716",
+      "gt_records": 22,
+      "d4_records": 160
+    },
+    {
+      "paper_id": 74,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2024.154111",
+      "gt_records": 7,
+      "d4_records": 378
+    },
+    {
+      "paper_id": 75,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Environmental Technology & Innovation",
+      "doi": "10.1016/j.eti.2024.103713",
+      "gt_records": 12,
+      "d4_records": 320
+    },
+    {
+      "paper_id": 76,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "ACS Appl.Mater. Interfaces2024,16,34936−34946",
+      "doi": "10.1021/acsami.4c04124",
+      "gt_records": 24,
+      "d4_records": 170
+    },
+    {
+      "paper_id": 77,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "RSC Adv., 2024, 14, 20240-20253",
+      "doi": "10.1039/D4RA02106A",
+      "gt_records": 75,
+      "d4_records": 389
+    },
+    {
+      "paper_id": 78,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Ind.Eng.Chem.Res.2024,63,10172−10183",
+      "doi": "10.1021/acs.iecr.4c01069",
+      "gt_records": 16,
+      "d4_records": 198
+    },
+    {
+      "paper_id": 79,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2024.05.258",
+      "gt_records": 12,
+      "d4_records": 476
+    },
+    {
+      "paper_id": 80,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Journal of Catalysis",
+      "doi": "10.1016/j.jcat.2024.115535",
+      "gt_records": 12,
+      "d4_records": 144
+    },
+    {
+      "paper_id": 81,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Nanoscale, 2024, 16, 11096-11108",
+      "doi": "10.1039/D4NR01409J",
+      "gt_records": 72,
+      "d4_records": 538
+    },
+    {
+      "paper_id": 82,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2024.151671",
+      "gt_records": 42,
+      "d4_records": 945
+    },
+    {
+      "paper_id": 83,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Journal of Environmental Chemical Engineering",
+      "doi": "10.1016/j.jece.2024.112606",
+      "gt_records": 40,
+      "d4_records": 890
+    },
+    {
+      "paper_id": 84,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Ind.Eng.Chem.Res.2024,63,6469−6479",
+      "doi": "10.1021/acs.iecr.4c00204",
+      "gt_records": 32,
+      "d4_records": 108
+    },
+    {
+      "paper_id": 85,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "ChemSusChem2024,17,e202400310",
+      "doi": "10.1002/cssc.202400310",
+      "gt_records": 23,
+      "d4_records": 55
+    },
+    {
+      "paper_id": 86,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Fuel365",
+      "doi": "10.1016/j.fuel.2024.131162",
+      "gt_records": 27,
+      "d4_records": 382
+    },
+    {
+      "paper_id": 87,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2023.08.216",
+      "gt_records": 14,
+      "d4_records": 309
+    },
+    {
+      "paper_id": 88,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2023.10.095",
+      "gt_records": 21,
+      "d4_records": 126
+    },
+    {
+      "paper_id": 89,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Fuel",
+      "doi": "10.1016/j.fuel.2023.130467",
+      "gt_records": 15,
+      "d4_records": 153
+    },
+    {
+      "paper_id": 90,
+      "year": 2024,
+      "split": "2024 Test",
+      "journal": "Small  2024, 20, 2308193",
+      "doi": "10.1002/smll.202308193",
+      "gt_records": 14,
+      "d4_records": 249
+    },
+    {
+      "paper_id": 91,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Environmental Chemical Engineering",
+      "doi": "10.1016/j.jece.2023.111109",
+      "gt_records": 30,
+      "d4_records": 866
+    },
+    {
+      "paper_id": 92,
+      "year": 2023,
+      "split": "Pre-2024 Train",
+      "journal": "Journal of Catalysis",
+      "doi": "10.1016/j.jcat.2023.07.021",
+      "gt_records": 25,
+      "d4_records": 36
+    }
+  ]
+}

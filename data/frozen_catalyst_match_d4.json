@@ -1,0 +1,2330 @@
+{
+ "created": "2026-12-04T17:44:03.222673",
+ "protocol": "curated PFC fuzzy_sim >= 0.80; one-to-one per DOI; support-formula conflicts and numeric composition mismatches rejected; leading-zero OCR and Unicode subscripts normalised",
+ "full_variant_path": "_ablation_full/variants/full_integrity_v6.json",
+ "full_variant_sha256": "f6c8d2e2c3f89bcb32d70cfc8abc9d03017bdc8c867b352786fd28c0e8b3f201",
+ "threshold": 0.8,
+ "n_matched": 377,
+ "entries": [
+  {
+   "doi": "https://doi.org/10.1002/anie.202317669",
+   "gt_sample": "Ni/Al2O3",
+   "sys_catalyst": "Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/anie.202317669",
+   "gt_sample": "Ni/SiO2",
+   "sys_catalyst": "Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/anie.202317669",
+   "gt_sample": "Ni/ZrO2",
+   "sys_catalyst": "Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/anie.202317669",
+   "gt_sample": "Ni/ZrO2-IM",
+   "sys_catalyst": "Ni/ZrO2-IM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202400310",
+   "gt_sample": "Ni/Al2O3",
+   "sys_catalyst": "Ni/Al₂O₃",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202400310",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202400310",
+   "gt_sample": "Ni/La2O3",
+   "sys_catalyst": "Ni/La2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202400310",
+   "gt_sample": "Ni/ZrO2",
+   "sys_catalyst": "Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202401514",
+   "gt_sample": "Ni/SiO2-AEM",
+   "sys_catalyst": "Ni/SiO2-AEM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202401514",
+   "gt_sample": "Ni/SiO2-HM",
+   "sys_catalyst": "Ni/SiO₂-HM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/cssc.202401514",
+   "gt_sample": "Ni/SiO2-IMP",
+   "sys_catalyst": "Ni/SiO₂-IM",
+   "similarity": 0.9412
+  },
+  {
+   "doi": "https://doi.org/10.1002/ente.202201526",
+   "gt_sample": "Ni/SiO2-HS",
+   "sys_catalyst": "Ni/SiO₂-HS",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/ente.202201526",
+   "gt_sample": "Ni/SiO2-HS-0Ti",
+   "sys_catalyst": "Ni/SiO2-HS-0Ti",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/ente.202201526",
+   "gt_sample": "Ni/SiO2-HS-2Ti",
+   "sys_catalyst": "Ni/SiO2-HS-2Ti",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/ente.202201526",
+   "gt_sample": "Ni/SiO2-IMP",
+   "sys_catalyst": "Ni/SiO₂-IMP",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/ente.202201526",
+   "gt_sample": "Ni/SiO2-SG",
+   "sys_catalyst": "Ni/SiO₂-SG",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/slct.202200113",
+   "gt_sample": "Ni/Ce0.1Zr0.9O2",
+   "sys_catalyst": "Ni/Ce0.1Zr0.9O2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/slct.202200113",
+   "gt_sample": "Ni/Ce0.25Zr0.75O2",
+   "sys_catalyst": "Ni/Ce0.25Zr0.75O2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/slct.202200113",
+   "gt_sample": "Ni/Ce0.2Zr0.8O2",
+   "sys_catalyst": "Ni/Ce0.2Zr0.8O2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/slct.202200113",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/slct.202200113",
+   "gt_sample": "Ni/ZrO2",
+   "sys_catalyst": "Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/smll.202308193",
+   "gt_sample": "Ni/SiO2",
+   "sys_catalyst": "Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1002/smll.202308193",
+   "gt_sample": "Ru1Ni/SiO2",
+   "sys_catalyst": "Ru₁Ni/SiO₂",
+   "similarity": 0.8889
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "15Ni/OMA-500",
+   "sys_catalyst": "15Ni/OMA-500",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-05Ni-500",
+   "sys_catalyst": "OMA-05Ni-500",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-15Ni-400",
+   "sys_catalyst": "OMA-15Ni-400",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-15Ni-500",
+   "sys_catalyst": "OMA-15Ni-500",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-15Ni-500-HCl",
+   "sys_catalyst": "OMA-15Ni-500-HCl",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-15Ni-700",
+   "sys_catalyst": "OMA-15Ni-700",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-15Ni-900",
+   "sys_catalyst": "OMA-15Ni-900",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcata.2017.10.012",
+   "gt_sample": "OMA-30Ni-500",
+   "sys_catalyst": "OMA-30Ni-500",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2018.11.024",
+   "gt_sample": "Ni/ZrO2-CP",
+   "sys_catalyst": "Ni/ZrO2-C",
+   "similarity": 0.9474
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2018.11.024",
+   "gt_sample": "Ni/ZrO2-P",
+   "sys_catalyst": "Ni/ZrO₂-P",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119562",
+   "gt_sample": "Ni/Ce",
+   "sys_catalyst": "Ni/Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119562",
+   "gt_sample": "Ni/Mg-Ce",
+   "sys_catalyst": "Ni/Mg-Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119562",
+   "gt_sample": "Ni/Pr-Ce",
+   "sys_catalyst": "Ni/Pr-Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119562",
+   "gt_sample": "Ni/Sm-Ce",
+   "sys_catalyst": "Ni/Sm-Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119564",
+   "gt_sample": "Ni-3Mg/SBA-15-AE",
+   "sys_catalyst": "Ni-3Mg/SBA-15-AE",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119564",
+   "gt_sample": "Ni-5Mg/SBA-15-AE",
+   "sys_catalyst": "Ni-5Mg/SBA-15-AE",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119564",
+   "gt_sample": "Ni-7Mg/SBA-15-AE",
+   "sys_catalyst": "Ni-7Mg/SBA-15-AE",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119564",
+   "gt_sample": "Ni/SBA-15-AE",
+   "sys_catalyst": "Ni/SBA-15-AE",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119564",
+   "gt_sample": "Ni/SBA-15-WI",
+   "sys_catalyst": "Ni/SBA-15-WI",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119581",
+   "gt_sample": "Ni/CeO2-C",
+   "sys_catalyst": "Ni/CeO2-C",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2020.119581",
+   "gt_sample": "Ni/CeO2-P",
+   "sys_catalyst": "Ni/CeO2-P",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2021.120206",
+   "gt_sample": "12CA-Ni/Y2O3",
+   "sys_catalyst": "12CA-Ni/Y2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2021.120206",
+   "gt_sample": "3CA-Ni/Y2O3",
+   "sys_catalyst": "3CA-Ni/Y2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2021.120206",
+   "gt_sample": "6CA-Ni/Y2O3",
+   "sys_catalyst": "6CA-Ni/Y2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2021.120206",
+   "gt_sample": "Ni/Y2O3",
+   "sys_catalyst": "Ni/Y2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2021.120454",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2021.120454",
+   "gt_sample": "Ni/mpCeO2",
+   "sys_catalyst": "Ni/mpCeO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121500",
+   "gt_sample": "Ni/-La(0)",
+   "sys_catalyst": "Ni/La-(0)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121500",
+   "gt_sample": "Ni/-La(1)",
+   "sys_catalyst": "Ni/La-(1)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121500",
+   "gt_sample": "Ni/La-(3.7)",
+   "sys_catalyst": "Ni/La-(3.7)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121500",
+   "gt_sample": "Ni/La-(6.6)",
+   "sys_catalyst": "Ni/La-(6.6)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121715",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121715",
+   "gt_sample": "Ni/CeO2NF",
+   "sys_catalyst": "Ni/CeO2NF",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121715",
+   "gt_sample": "NiNPs/CeO2",
+   "sys_catalyst": "NiNPs/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121715",
+   "gt_sample": "NiNPs/CeO2NF",
+   "sys_catalyst": "NiNPs/CeO2NF",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121715",
+   "gt_sample": "NiNPs@CeO2NF",
+   "sys_catalyst": "NiNPs@CeO2NF",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121836",
+   "gt_sample": "Ni/CSG",
+   "sys_catalyst": "Ni/CSG",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121836",
+   "gt_sample": "Ni/MPC",
+   "sys_catalyst": "Ni/MPC",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apcatb.2022.121836",
+   "gt_sample": "Ni/PC",
+   "sys_catalyst": "Ni/PC",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apmt.2022.101577",
+   "gt_sample": "NYAl",
+   "sys_catalyst": "NYAl",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apmt.2022.101577",
+   "gt_sample": "NYM",
+   "sys_catalyst": "NYM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apmt.2022.101577",
+   "gt_sample": "NYMAl2",
+   "sys_catalyst": "NYMAl2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apmt.2022.101577",
+   "gt_sample": "NYMAl5",
+   "sys_catalyst": "NYMAl5",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apmt.2022.101577",
+   "gt_sample": "NYMAl8",
+   "sys_catalyst": "NYMAl8",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2019.03.217",
+   "gt_sample": "6Ni/Z",
+   "sys_catalyst": "6Ni/Z",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2019.03.217",
+   "gt_sample": "Ni/Mg1/4",
+   "sys_catalyst": "NiMg1/4",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2019.03.217",
+   "gt_sample": "Ni/Mg1/6",
+   "sys_catalyst": "NiMg₁/₆",
+   "similarity": 0.8333
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2019.03.217",
+   "gt_sample": "NiMg1",
+   "sys_catalyst": "NiMg₁",
+   "similarity": 0.8
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2023.158945",
+   "gt_sample": "10Ni",
+   "sys_catalyst": "10Ni",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2023.158945",
+   "gt_sample": "1Ir10Ni",
+   "sys_catalyst": "1Ir10Ni",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2023.158945",
+   "gt_sample": "1Pd10Ni",
+   "sys_catalyst": "1Pd10Ni",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2023.158945",
+   "gt_sample": "1Pt10Ni",
+   "sys_catalyst": "1Pt10Ni",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2023.158945",
+   "gt_sample": "1Rh10Ni",
+   "sys_catalyst": "1Rh10Ni",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.apsusc.2023.158945",
+   "gt_sample": "1Ru10Ni",
+   "sys_catalyst": "1Ru10Ni",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.catcom.2022.106437",
+   "gt_sample": "Ni-Al-A",
+   "sys_catalyst": "NiAl-A",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2022.137031",
+   "gt_sample": "Ni/c-ZrO2",
+   "sys_catalyst": "Ni/c-ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2022.137031",
+   "gt_sample": "Ni/m-ZrO2",
+   "sys_catalyst": "Ni/m-ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.149471",
+   "gt_sample": "Ni/(0.03AB)CeO2",
+   "sys_catalyst": "Ni/(0.03AB)CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.149471",
+   "gt_sample": "Ni/(0.06AB)CeO2",
+   "sys_catalyst": "Ni/(0.06AB)CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.149471",
+   "gt_sample": "Ni/(0.09AB)CeO2",
+   "sys_catalyst": "Ni/(0.09AB)CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.151671",
+   "gt_sample": "Ni-AA",
+   "sys_catalyst": "Ni-AA",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.151671",
+   "gt_sample": "Ni-AA-0.5H",
+   "sys_catalyst": "Ni-AA-0.5H",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.151671",
+   "gt_sample": "Ni-AA-1H",
+   "sys_catalyst": "Ni-AA-1H",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.151671",
+   "gt_sample": "Ni-AA-2H",
+   "sys_catalyst": "Ni-AA-2H",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.151671",
+   "gt_sample": "Ni-AA-3H",
+   "sys_catalyst": "Ni-AA-3H",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.152937",
+   "gt_sample": "Ni/BN",
+   "sys_catalyst": "Ni/BN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.152937",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.152937",
+   "gt_sample": "Ni/CeO2-BN",
+   "sys_catalyst": "Ni/CeO2-BN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.154111",
+   "gt_sample": "NiPs-BM-400-6-F-H",
+   "sys_catalyst": "NiPs-BM-400-6-F-H",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "Ni/CeO2-650",
+   "sys_catalyst": "Ni/CeO2-650",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "SiO2@15%Ni@CeO2",
+   "sys_catalyst": "solid SiO2@15%Ni@CeO2",
+   "similarity": 0.8485
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollowNi/CeO2-450",
+   "sys_catalyst": "Hollow Ni/CeO2-450",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollowNi/CeO2-550",
+   "sys_catalyst": "Hollow Ni/CeO2-550",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollowNi/CeO2-650",
+   "sys_catalyst": "Hollow Ni/CeO2-650",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollowNi/CeO2-800",
+   "sys_catalyst": "Hollow Ni/CeO2-800",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.eti.2024.103713",
+   "gt_sample": "Ni/CeO2-La2O3-mp",
+   "sys_catalyst": "Ni/CeO2-La2O3-mp",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.eti.2024.103713",
+   "gt_sample": "Ni/CeO2-mp",
+   "sys_catalyst": "Ni/CeO2-mp",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.eti.2024.103713",
+   "gt_sample": "Ni/SBA-15",
+   "sys_catalyst": "Ni/SBA-15",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Ca-Ni/Al2O3",
+   "sys_catalyst": "Ca-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Ce-Ni/Al2O3",
+   "sys_catalyst": "Ce-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Co-Ni/Al2O3",
+   "sys_catalyst": "Co-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Cr-Ni/Al2O3",
+   "sys_catalyst": "Cr-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Cu-Ni/Al2O3",
+   "sys_catalyst": "Cu-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Fe-Ni/Al2O3",
+   "sys_catalyst": "Fe-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "K-Ni/Al2O3",
+   "sys_catalyst": "K-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "La-Ni/Al2O3",
+   "sys_catalyst": "La-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Mg-Ni/Al2O3",
+   "sys_catalyst": "Mg-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Mn-Ni/Al2O3",
+   "sys_catalyst": "Mn-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Na-Ni/Al2O3",
+   "sys_catalyst": "Na-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Ni/Al2O3",
+   "sys_catalyst": "Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Sc-Ni/Al2O3",
+   "sys_catalyst": "Sc-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Ti-Ni/Al2O3",
+   "sys_catalyst": "Ti-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "V-Ni/Al2O3",
+   "sys_catalyst": "V-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Zn-Ni/Al2O3",
+   "sys_catalyst": "Zn-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2019.115654",
+   "gt_sample": "Zr-Ni/Al2O3",
+   "sys_catalyst": "Zr-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.121388",
+   "gt_sample": "DPU16",
+   "sys_catalyst": "DPU16",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.121388",
+   "gt_sample": "DPU8",
+   "sys_catalyst": "DPU8",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.121388",
+   "gt_sample": "ED",
+   "sys_catalyst": "ED",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.121388",
+   "gt_sample": "WI",
+   "sys_catalyst": "WI",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.122829",
+   "gt_sample": "10Ni/10Y/SBA-16",
+   "sys_catalyst": "10Ni/10Y/SBA-16",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.122829",
+   "gt_sample": "10Ni/20Y/SBA-16",
+   "sys_catalyst": "10Ni/20Y/SBA-16",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.122829",
+   "gt_sample": "10Ni/5Y/SBA-16",
+   "sys_catalyst": "10Ni/5Y/SBA-16",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2021.122829",
+   "gt_sample": "10Ni/SBA-16",
+   "sys_catalyst": "10Ni/SBA-16",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2022.126369",
+   "gt_sample": "Ni/CeO2-12M",
+   "sys_catalyst": "Ni/CeO2-12M",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2022.126369",
+   "gt_sample": "Ni/CeO2-6M",
+   "sys_catalyst": "Ni/CeO2-6M",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2022.126369",
+   "gt_sample": "Ni/CeO2-9M",
+   "sys_catalyst": "Ni/CeO2- 9M",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2022.127309",
+   "gt_sample": "Ni-CeO2/hBFS",
+   "sys_catalyst": "Ni-CeO2/hBFS",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2022.127309",
+   "gt_sample": "Ni/hBFS",
+   "sys_catalyst": "Ni/hBFS",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2023.130467",
+   "gt_sample": "NiPs-DH",
+   "sys_catalyst": "NiPS-DH",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2023.130467",
+   "gt_sample": "NiPs-DH-60G",
+   "sys_catalyst": "NiPs-DH-60G",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2023.130467",
+   "gt_sample": "NiPs-HT",
+   "sys_catalyst": "NiPS-HT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131162",
+   "gt_sample": "20Ni/AF-KCC-1",
+   "sys_catalyst": "20Ni/AF-KCC-1",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131162",
+   "gt_sample": "20Ni/KCC-1",
+   "sys_catalyst": "20Ni/KCC-1",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131162",
+   "gt_sample": "20Ni/SiO2",
+   "sys_catalyst": "20Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131998",
+   "gt_sample": "10Ni-La/SiO2",
+   "sys_catalyst": "10Ni-La/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131998",
+   "gt_sample": "6Ni-La/SiO2",
+   "sys_catalyst": "6Ni-La/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131998",
+   "gt_sample": "8Ni-La/SiO2",
+   "sys_catalyst": "8Ni-La/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.131998",
+   "gt_sample": "Ni/SiO2",
+   "sys_catalyst": "Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.132962",
+   "gt_sample": "Im-ZrCeNi",
+   "sys_catalyst": "Im-ZrCeNi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.132962",
+   "gt_sample": "St-In-ZrCeNi",
+   "sys_catalyst": "St-In-ZrCeNi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.132962",
+   "gt_sample": "St-ZrCeNi",
+   "sys_catalyst": "St-ZrCeNi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.132962",
+   "gt_sample": "St-ZrNi",
+   "sys_catalyst": "St-ZrNi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.133034",
+   "gt_sample": "Ni/CeLa(5:5)",
+   "sys_catalyst": "Ni/CeLa (5:5)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.133034",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.133137",
+   "gt_sample": "Ni/0.1Zr-CeO2",
+   "sys_catalyst": "Ni/0.1Zr-CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fuel.2024.133137",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2017.12.082",
+   "gt_sample": "NiLa0",
+   "sys_catalyst": "NiLa0",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2017.12.082",
+   "gt_sample": "NiLa2",
+   "sys_catalyst": "NiLa2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2017.12.082",
+   "gt_sample": "NiLa5",
+   "sys_catalyst": "NiLa5",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2017.12.082",
+   "gt_sample": "NiLa5-C",
+   "sys_catalyst": "NiLa5-C",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2017.12.082",
+   "gt_sample": "NiLa8",
+   "sys_catalyst": "NiLa8",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2019.02.129",
+   "gt_sample": "15wt%Ni/Al2O3",
+   "sys_catalyst": "15% Ni/Al₂O₃",
+   "similarity": 0.9
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2019.02.129",
+   "gt_sample": "25wt%Ni/Al2O3",
+   "sys_catalyst": "25% Ni/Al₂O₃",
+   "similarity": 0.9
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2019.02.129",
+   "gt_sample": "40wt%Ni/Al2O3",
+   "sys_catalyst": "40% Ni/Al₂O₃",
+   "similarity": 0.9
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2019.02.129",
+   "gt_sample": "5wt%Ni/Al2O3",
+   "sys_catalyst": "5% Ni/Al₂O₃",
+   "similarity": 0.8889
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.10.054",
+   "gt_sample": "Ni/S-550R",
+   "sys_catalyst": "Ni/S-550R",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.10.054",
+   "gt_sample": "Ni/S-600R",
+   "sys_catalyst": "Ni/S-600R",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.10.054",
+   "gt_sample": "Ni/S-700R",
+   "sys_catalyst": "Ni/S-700R",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.10.054",
+   "gt_sample": "Ni/S-800R",
+   "sys_catalyst": "Ni/S-800R",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.11.011",
+   "gt_sample": "Ni/S(CI)",
+   "sys_catalyst": "Ni/S-(CI)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.11.011",
+   "gt_sample": "Ni/S(VI)",
+   "sys_catalyst": "Ni/S-(VI)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.11.011",
+   "gt_sample": "ZrNi-0.4(CI)",
+   "sys_catalyst": "ZnNi-0.4(CI)",
+   "similarity": 0.9167
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.11.011",
+   "gt_sample": "ZrNi-0.8(CI)",
+   "sys_catalyst": "ZnNi-0.8(CI)",
+   "similarity": 0.9167
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.11.011",
+   "gt_sample": "ZrNi-1.7(CI)",
+   "sys_catalyst": "ZrNi-1.7(CI)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2022.11.011",
+   "gt_sample": "ZrNi-2.5(CI)",
+   "sys_catalyst": "ZnNi-2.5(CI)",
+   "similarity": 0.9167
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2023.08.216",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2023.08.216",
+   "gt_sample": "Ni/CeO2-EDA",
+   "sys_catalyst": "Ni/CeO₂-EDA",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2023.10.095",
+   "gt_sample": "Ni/CeO2-Cub",
+   "sys_catalyst": "Ni/CeO2-Cub",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2023.10.095",
+   "gt_sample": "Ni/CeO2-Oct",
+   "sys_catalyst": "Ni/CeO₂-Oct",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2023.10.095",
+   "gt_sample": "Ni/SiO2",
+   "sys_catalyst": "Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.04.060",
+   "gt_sample": "Ni-MgO-CP",
+   "sys_catalyst": "Ni-MgO-CP",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.04.060",
+   "gt_sample": "Ni-MgO-IW",
+   "sys_catalyst": "Ni-MgO-IW",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.04.060",
+   "gt_sample": "Ni-MgO-SG",
+   "sys_catalyst": "Ni-MgO-SG",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.05.258",
+   "gt_sample": "NiPs-RT",
+   "sys_catalyst": "NiPs-RT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.05.258",
+   "gt_sample": "NiPs-RT-6",
+   "sys_catalyst": "NiPs-RT-6",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.06.284",
+   "gt_sample": "Ni/Na-HNTs",
+   "sys_catalyst": "Ni/Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.06.284",
+   "gt_sample": "NiMg0.5/Na-HNTs",
+   "sys_catalyst": "NiMg0.5/Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.06.284",
+   "gt_sample": "NiMg1.0/Na-HNTs",
+   "sys_catalyst": "NiMg1.0/Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.06.284",
+   "gt_sample": "NiMg1.5/Na-HNTs",
+   "sys_catalyst": "NiMg1.5/Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.07.302",
+   "gt_sample": "Ni-AC",
+   "sys_catalyst": "Ni-AC",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.07.302",
+   "gt_sample": "Ni-CB",
+   "sys_catalyst": "Ni-CB",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.07.302",
+   "gt_sample": "Ni-CI",
+   "sys_catalyst": "Ni-CI",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.ijhydene.2024.07.302",
+   "gt_sample": "Ni-N",
+   "sys_catalyst": "Ni-N",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.07.021",
+   "gt_sample": "30 NiO/SiO2",
+   "sys_catalyst": "30 NiO/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.07.021",
+   "gt_sample": "40 NiO/SiO2",
+   "sys_catalyst": "40 NiO/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.07.021",
+   "gt_sample": "50 NiO/SiO2",
+   "sys_catalyst": "50 NiO/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.07.021",
+   "gt_sample": "50 NiO/SiO2-IM",
+   "sys_catalyst": "50 NiO/SiO2-IM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.07.021",
+   "gt_sample": "60 NiO/SiO2",
+   "sys_catalyst": "60 NiO/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.115129",
+   "gt_sample": "Ni/3DOM-La2O2CO3",
+   "sys_catalyst": "Ni/3DOM-La2O2CO3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.115129",
+   "gt_sample": "Ni/3DOM-La2O3",
+   "sys_catalyst": "Ni/3DOM-La2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.115129",
+   "gt_sample": "Ni/La2O2CO3",
+   "sys_catalyst": "Ni/La2O2CO3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2023.115129",
+   "gt_sample": "Ni/La2O3",
+   "sys_catalyst": "Ni/La2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2024.115535",
+   "gt_sample": "Ni2.5Pd0.1CeOx",
+   "sys_catalyst": "Ni₂.5Pd₀.1CeOₓ",
+   "similarity": 0.9286
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2016.07.010",
+   "gt_sample": "Ni/ZrO2-E",
+   "sys_catalyst": "Ni/ZrO2-E",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2016.07.010",
+   "gt_sample": "Ni/ZrO2-G1",
+   "sys_catalyst": "Ni/ZrO2-G1",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2016.07.010",
+   "gt_sample": "Ni/ZrO2-G2",
+   "sys_catalyst": "Ni/ZrO2-G2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2016.07.010",
+   "gt_sample": "Ni/ZrO2-P",
+   "sys_catalyst": "Ni/ZrO2-P",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2016.07.010",
+   "gt_sample": "Ni/ZrO2-U",
+   "sys_catalyst": "Ni/ZrO2-U",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2016.07.010",
+   "gt_sample": "Ni/ZrO2-imp",
+   "sys_catalyst": "Ni/ZrO2-imp",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2019.08.020",
+   "gt_sample": "Ni-Ce/AC",
+   "sys_catalyst": "Ni-Ce/AC",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2019.08.020",
+   "gt_sample": "Ni-Ce/RGO",
+   "sys_catalyst": "Ni-Ce/RGO",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2019.08.020",
+   "gt_sample": "Ni-Ce/γ-Al2O3",
+   "sys_catalyst": "Ni-Ce/γ-Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2019.08.020",
+   "gt_sample": "Ni/AC",
+   "sys_catalyst": "Ni/AC",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2019.08.020",
+   "gt_sample": "Ni/RGO",
+   "sys_catalyst": "Ni/RGO",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2019.08.020",
+   "gt_sample": "Ni/γ-Al2O3",
+   "sys_catalyst": "Ni/γ-Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2020.01.016",
+   "gt_sample": "Ni/Ba0.1Ce0.9Ox",
+   "sys_catalyst": "Ni/Ba₀.₁Ce₀.₉Oₓ",
+   "similarity": 0.8571
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2020.01.016",
+   "gt_sample": "Ni/Ca0.1Ce0.9Ox",
+   "sys_catalyst": "Ni/Ca₀.₁Ce₀.₉Oₓ",
+   "similarity": 0.8571
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2020.01.016",
+   "gt_sample": "Ni/Ca0.1Ce0.9Ox-IMP",
+   "sys_catalyst": "Ni/Ca₀.₁Ce₀.₉Oₓ-IMP",
+   "similarity": 0.8824
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2020.01.016",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2020.01.016",
+   "gt_sample": "Ni/Mg0.1Ce0.9Ox",
+   "sys_catalyst": "Ni/Mg₀.₁Ce₀.₉Oₓ",
+   "similarity": 0.8571
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2020.01.016",
+   "gt_sample": "Ni/Sr0.1Ce0.9Ox",
+   "sys_catalyst": "Ni/Sr₀.₁Ce₀.₉Oₓ",
+   "similarity": 0.8571
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2022.101983",
+   "gt_sample": "HT",
+   "sys_catalyst": "HT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2022.101983",
+   "gt_sample": "SGC_100_300",
+   "sys_catalyst": "SCS_100_300",
+   "similarity": 0.9091
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2022.101983",
+   "gt_sample": "SGC_175_300",
+   "sys_catalyst": "SCS_175_300",
+   "similarity": 0.9091
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2022.101983",
+   "gt_sample": "SGS_100_500",
+   "sys_catalyst": "SCS_100_500",
+   "similarity": 0.9091
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2022.101983",
+   "gt_sample": "SGS_175_500",
+   "sys_catalyst": "SCS_175_500",
+   "similarity": 0.9091
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2024.102678",
+   "gt_sample": "Ni/Al-100",
+   "sys_catalyst": "Ni/Al-100",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2024.102678",
+   "gt_sample": "Ni/Al-350",
+   "sys_catalyst": "Ni/Al-350",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2024.102678",
+   "gt_sample": "Ni/Al-500",
+   "sys_catalyst": "Ni/Al-500",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcou.2024.102678",
+   "gt_sample": "Ni/Al-700",
+   "sys_catalyst": "Ni/Al-700",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.109538",
+   "gt_sample": "N/AZ600",
+   "sys_catalyst": "N/AZ600",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.109538",
+   "gt_sample": "N/AZ700",
+   "sys_catalyst": "N/AZ700",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.109538",
+   "gt_sample": "N/AZ800",
+   "sys_catalyst": "N/AZ800",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.110331",
+   "gt_sample": "10Ni/ATP",
+   "sys_catalyst": "10Ni/ATP",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.110331",
+   "gt_sample": "10Ni/Dia",
+   "sys_catalyst": "10Ni/Dia",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.110331",
+   "gt_sample": "10Ni/Hly",
+   "sys_catalyst": "10Ni/Hly",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.110331",
+   "gt_sample": "10Ni/Mnt",
+   "sys_catalyst": "10Ni/Mnt",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.110331",
+   "gt_sample": "10Ni/Sep",
+   "sys_catalyst": "10Ni/Sep",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.110331",
+   "gt_sample": "10Ni/SiO2",
+   "sys_catalyst": "10Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.111109",
+   "gt_sample": "Ni-Ca/eg-C3N4",
+   "sys_catalyst": "Ni-Ca/eg-C₃N₄",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.111109",
+   "gt_sample": "Ni-Mg/eg-C3N4",
+   "sys_catalyst": "Ni-Mg/eg-C3N4",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2023.111109",
+   "gt_sample": "Ni/eg-C3N4",
+   "sys_catalyst": "Ni/eg-C₃N₄",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2024.112606",
+   "gt_sample": "La0.9Ba0.1NiO3/DMSN",
+   "sys_catalyst": "La₀.₉Ba₀.₁NiO₃/DMSN",
+   "similarity": 0.9444
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2024.112606",
+   "gt_sample": "La0.9Ca0.1NiO3/DMSN",
+   "sys_catalyst": "La₀.₉Ca₀.₁NiO₃/DMSN",
+   "similarity": 0.9444
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2024.112606",
+   "gt_sample": "La0.9Sr0.1NiO3/DMSN",
+   "sys_catalyst": "La₀.₉Sr₀.₁NiO₃/DMSN",
+   "similarity": 0.9444
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jece.2024.112606",
+   "gt_sample": "LaNiO3/DMSN",
+   "sys_catalyst": "LaNiO3/DMSN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2019.08.024",
+   "gt_sample": "LCN-Z",
+   "sys_catalyst": "LCN-Z",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2019.08.024",
+   "gt_sample": "LN-Z",
+   "sys_catalyst": "LN-Z",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2019.08.024",
+   "gt_sample": "N-Z",
+   "sys_catalyst": "N-Z",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2019.08.024",
+   "gt_sample": "NC-Z",
+   "sys_catalyst": "NC-Z",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2020.11.011",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2020.11.011",
+   "gt_sample": "Ni/CeO2-Air",
+   "sys_catalyst": "Ni/CeO2-Air",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2020.11.011",
+   "gt_sample": "Ni/CeO2-H2",
+   "sys_catalyst": "Ni/CeO2-H2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2020.11.011",
+   "gt_sample": "Ni/CeO2-N2",
+   "sys_catalyst": "Ni/CeO2-N2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2022.04.003",
+   "gt_sample": "Ni/Ce",
+   "sys_catalyst": "Ni/Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2022.04.003",
+   "gt_sample": "Ni/Pr10Ce",
+   "sys_catalyst": "Ni/Pr10Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jechem.2022.04.003",
+   "gt_sample": "Ni/Pr50Ce",
+   "sys_catalyst": "Ni/Pr50Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jiec.2021.05.026",
+   "gt_sample": "15Ni/NS-MFI",
+   "sys_catalyst": "15Ni/NS-MFI",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jiec.2021.05.026",
+   "gt_sample": "15Ni3La/B-MFI",
+   "sys_catalyst": "15Ni3La/B-MFI",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jiec.2021.05.026",
+   "gt_sample": "15Ni3La/MCM-48",
+   "sys_catalyst": "15Ni3La/MCM-48",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jiec.2021.05.026",
+   "gt_sample": "15Ni3La/NS-MFI",
+   "sys_catalyst": "15Ni3La/NS-MFI",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jngse.2015.09.066",
+   "gt_sample": "Ni/Al-c",
+   "sys_catalyst": "Ni/Al-c",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jngse.2015.09.066",
+   "gt_sample": "Ni/Al-p",
+   "sys_catalyst": "Ni/Al- p",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jngse.2015.09.066",
+   "gt_sample": "Ni/CeAl-c",
+   "sys_catalyst": "Ni/CeAl-c",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jngse.2015.09.066",
+   "gt_sample": "Ni/CeAl-p",
+   "sys_catalyst": "Ni/CeAl-p",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "0.1%La-Ni/Al2O3",
+   "sys_catalyst": "01%La-Ni/Al2O3",
+   "similarity": 0.9655
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "0.1%La-Ni/SiO2",
+   "sys_catalyst": "0.1%La-Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "0.5%La-Ni/Al2O3",
+   "sys_catalyst": "0.5%La-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "0.5%La-Ni/SiO2",
+   "sys_catalyst": "0.5%La-Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "1%La-Ni/Al2O3",
+   "sys_catalyst": "1%La-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "1%La-Ni/SiO2",
+   "sys_catalyst": "1%La-Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "15Ni/Al2O3",
+   "sys_catalyst": "15%Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "15Ni/SiO2",
+   "sys_catalyst": "15%Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "5%La-Ni/Al2O3",
+   "sys_catalyst": "5%La-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "5%La-Ni/SiO2",
+   "sys_catalyst": "5%La-Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "7.5%La-Ni/Al2O3",
+   "sys_catalyst": "7.5%La-Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.joei.2019.05.009",
+   "gt_sample": "7.5%La-Ni/SiO2",
+   "sys_catalyst": "7.5%La-Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.wasman.2020.04.014",
+   "gt_sample": "Ni-Re/CCFA",
+   "sys_catalyst": "Ni-Re/CCFA",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.wasman.2020.04.014",
+   "gt_sample": "Ni/CCFA",
+   "sys_catalyst": "Ni/CCFA",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.energyfuels.2c03701",
+   "gt_sample": "80Ni-Zn/SiO2",
+   "sys_catalyst": "80Ni-Zn/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.energyfuels.2c03701",
+   "gt_sample": "Ni/SiO2",
+   "sys_catalyst": "Ni/SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.energyfuels.7b03826",
+   "gt_sample": "Ni/MCM-41",
+   "sys_catalyst": "Ni/MCM-41",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.energyfuels.7b03826",
+   "gt_sample": "Ni/SBA-15",
+   "sys_catalyst": "Ni/SBA-15",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.energyfuels.7b03826",
+   "gt_sample": "Ni/SiO2",
+   "sys_catalyst": "Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.energyfuels.7b03826",
+   "gt_sample": "Ni/ZSM-5",
+   "sys_catalyst": "Ni/ZSM-5",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.1c01953",
+   "gt_sample": "Ni/GA",
+   "sys_catalyst": "Ni/GA",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.1c01953",
+   "gt_sample": "Ni/GO",
+   "sys_catalyst": "Ni/GO",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c00204",
+   "gt_sample": "Ni/0.5Na-HNTs",
+   "sys_catalyst": "Ni/0.5Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c00204",
+   "gt_sample": "Ni/1.0Na-HNTs",
+   "sys_catalyst": "Ni/1.0Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c00204",
+   "gt_sample": "Ni/1.5Na-HNTs",
+   "sys_catalyst": "Ni/1.5Na-HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c00204",
+   "gt_sample": "Ni/HNTs",
+   "sys_catalyst": "Ni/HNTs",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "10Ni/SiO2(0.15)",
+   "sys_catalyst": "10Ni/SiO2(015)",
+   "similarity": 0.9655
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "20Ni/SiO2(0.15)",
+   "sys_catalyst": "20Ni/SiO2(015)",
+   "similarity": 0.9655
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-0.5CeO2/SiO2(0.15)",
+   "sys_catalyst": "30Ni-05CeO2/SiO2(015)",
+   "similarity": 0.9545
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-10CeO2/SiO2(0.15)",
+   "sys_catalyst": "30Ni-10CeO2/SiO2(015)",
+   "similarity": 0.9767
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-1CeO2/SiO2(0)",
+   "sys_catalyst": "30Ni-1CeO₂/SiO₂(0)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-1CeO2/SiO2(0.05)",
+   "sys_catalyst": "30Ni-1CeO₂/SiO₂(0.05)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-1CeO2/SiO2(0.1)",
+   "sys_catalyst": "30Ni-1CeO₂/SiO₂(0.1)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-1CeO2/SiO2(0.15)",
+   "sys_catalyst": "30Ni–1CeO2/SiO2(0.15)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-1CeO2/SiO2(0.2)",
+   "sys_catalyst": "30Ni-1CeO₂/SiO₂(0.2)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-1CeO2/SiO2(0.5)",
+   "sys_catalyst": "30Ni-1CeO₂/SiO₂(0.5)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-3CeO2/SiO2(0.15)",
+   "sys_catalyst": "30Ni-3CeO2/SiO2(015)",
+   "similarity": 0.9756
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni-5CeO2/SiO2(0.15)",
+   "sys_catalyst": "30Ni-5CeO2/SiO2(015)",
+   "similarity": 0.9756
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni/SiO2(0.15)",
+   "sys_catalyst": "30Ni/SiO₂(0.15)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "30Ni/SiO2(0.15)(im)",
+   "sys_catalyst": "30Ni/SiO₂(0.15)(im)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c01069",
+   "gt_sample": "40Ni/SiO2(0.15)",
+   "sys_catalyst": "40Ni/SiO2(015)",
+   "similarity": 0.9655
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c02490",
+   "gt_sample": "Ni/Ce0.9Al0.1Ox",
+   "sys_catalyst": "Ni/Ce₀.₉Al₀.₁Oₓ",
+   "similarity": 0.8571
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c02490",
+   "gt_sample": "Ni/Ce0.9Sm0.1Ox",
+   "sys_catalyst": "Ni/Ce0.9Sm0.1Ox",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c02490",
+   "gt_sample": "Ni/Ce0.9Y0.1Ox",
+   "sys_catalyst": "Ni/Ce₀.₉Y₀.₁Oₓ",
+   "similarity": 0.8462
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.iecr.4c02490",
+   "gt_sample": "Ni/Ce0.9Zr0.1Ox",
+   "sys_catalyst": "Ni/Ce0.9Pr0.1Ox",
+   "similarity": 0.9333
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.inorgchem.0c00600",
+   "gt_sample": "Ni-CeO2@SiO2",
+   "sys_catalyst": "Ni-CeO₂@SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acs.inorgchem.0c00600",
+   "gt_sample": "Ni@SiO2",
+   "sys_catalyst": "Ni@SiO₂",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsami.4c04124",
+   "gt_sample": "33Ni/ZrO2",
+   "sys_catalyst": "33Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsami.4c04124",
+   "gt_sample": "50Ni/ZrO2",
+   "sys_catalyst": "50Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsami.4c04124",
+   "gt_sample": "60Ni/ZrO2",
+   "sys_catalyst": "60Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsami.4c04124",
+   "gt_sample": "66Ni/ZrO2",
+   "sys_catalyst": "66Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsami.4c04124",
+   "gt_sample": "71Ni/ZrO2",
+   "sys_catalyst": "71Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsami.4c04124",
+   "gt_sample": "75Ni/ZrO2",
+   "sys_catalyst": "75Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acsanm.3c05492",
+   "gt_sample": "Ni(17%)/HNTs-8AC",
+   "sys_catalyst": "Ni(17%)/HNTs-8AC",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acscatal.2c02535",
+   "gt_sample": "Ni/CeO2-C",
+   "sys_catalyst": "Ni/CeO2-C",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acscatal.2c02535",
+   "gt_sample": "Ni/CeO2-O",
+   "sys_catalyst": "Ni/CeO₂-O",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acscatal.2c02535",
+   "gt_sample": "Ni/CeO2-R",
+   "sys_catalyst": "Ni/CeO₂-R",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.0c01148",
+   "gt_sample": "N/S-24-Hy",
+   "sys_catalyst": "N/S-24-Hy",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.0c01148",
+   "gt_sample": "N/S-IM",
+   "sys_catalyst": "N/S-Im",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.4c05125",
+   "gt_sample": "Ni3@Na3.9K5.2(5.3)/SiO2-red",
+   "sys_catalyst": "Ni3@Na3.9K5.2(5.3)/SiO2-red",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.4c05125",
+   "gt_sample": "Ni3@Na6.5K8.7(10.7)/SiO2-red",
+   "sys_catalyst": "Ni3/Na6.5K8.7(10.7)/SiO2-red",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.4c05125",
+   "gt_sample": "Ni4/SiO2-red",
+   "sys_catalyst": "Ni4/SiO2-red",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.4c05125",
+   "gt_sample": "Ni4@Na0.8K1.0(0.9)/SiO2-red",
+   "sys_catalyst": "Ni4@Na0.8K1.0(0.9)/SiO2-red",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.4c05125",
+   "gt_sample": "Ni4@Na1.5K2.0(1.8)/SiO2-red",
+   "sys_catalyst": "Ni4@Na1.5K2.0(1.8)/SiO2-red",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.9b02563",
+   "gt_sample": "2Ni/SBA-15",
+   "sys_catalyst": "2Ni/SBA-15",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.9b02563",
+   "gt_sample": "Ni-La2O3/SBA-15(C)",
+   "sys_catalyst": "Ni-La2O3/SBA-15(C)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.9b02563",
+   "gt_sample": "Ni-La2O3/SBA-15(I)",
+   "sys_catalyst": "Ni-La2O3/SBA-15(I)",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1021/acssuschemeng.9b02563",
+   "gt_sample": "Ni/SBA-15",
+   "sys_catalyst": "Ni/SBA-15",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-023-31958-1",
+   "gt_sample": "10%Ni/MCN",
+   "sys_catalyst": "10% Ni/MCN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-023-31958-1",
+   "gt_sample": "15%Ni/MCN",
+   "sys_catalyst": "15% Ni/MCN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-023-31958-1",
+   "gt_sample": "20%Ni/MCN",
+   "sys_catalyst": "20% Ni/MCN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-023-31958-1",
+   "gt_sample": "5%Ni/MCN",
+   "sys_catalyst": "5% Ni/MCN",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/Al2O3",
+   "sys_catalyst": "Ni/Al2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/CaO",
+   "sys_catalyst": "Ni/CaO",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/La2O3",
+   "sys_catalyst": "Ni/La2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/MgO",
+   "sys_catalyst": "Ni/MgO",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/MnO",
+   "sys_catalyst": "Ni/MnO",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/Y2O3",
+   "sys_catalyst": "Ni/Y2O3",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-024-73848-0",
+   "gt_sample": "Ni/ZrO2",
+   "sys_catalyst": "Ni/ZrO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C4RA12861C",
+   "gt_sample": "20Ni/SiO2",
+   "sys_catalyst": "20Ni/SiO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C4RA12861C",
+   "gt_sample": "20Ni/SiO2-Al",
+   "sys_catalyst": "20Ni/SiO2-Al",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C4RA12861C",
+   "gt_sample": "20Ni/SiO2-Si",
+   "sys_catalyst": "20Ni/SiO2-Si",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C4RA12861C",
+   "gt_sample": "20Ni/SiO2-Zr",
+   "sys_catalyst": "20Ni/SiO2-Zr",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C8NR03882A",
+   "gt_sample": "10Ni-1La/oCNT",
+   "sys_catalyst": "10Ni-1La/oCNT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C8NR03882A",
+   "gt_sample": "10Ni-2La/oCNT",
+   "sys_catalyst": "10Ni-2La/oCNT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C8NR03882A",
+   "gt_sample": "10Ni-4La/oCNT",
+   "sys_catalyst": "10Ni-4La/oCNT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C8NR03882A",
+   "gt_sample": "10Ni-6La/oCNT",
+   "sys_catalyst": "10Ni-6La/oCNT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/C8NR03882A",
+   "gt_sample": "10Ni/oCNT",
+   "sys_catalyst": "10Ni/oCNT",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4NR01409J",
+   "gt_sample": "Ni/Ca0.05Ce0.95Oy",
+   "sys_catalyst": "Ni/Ca0.05Ce0.95Oy",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4NR01409J",
+   "gt_sample": "Ni/Ca0.125Ce0.875Oy",
+   "sys_catalyst": "Ni/Ca0.125Ce0.875Oy",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4NR01409J",
+   "gt_sample": "Ni/Ca0.1Ce0.9Oy",
+   "sys_catalyst": "Ni/Ca0.1Ce0.9Oy",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4NR01409J",
+   "gt_sample": "Ni/Ca0.25Ce0.75Oy",
+   "sys_catalyst": "Ni/Ca0.25Ce0.75Oy",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4NR01409J",
+   "gt_sample": "Ni/Ca0.4Ce0.6Oy",
+   "sys_catalyst": "Ni/Ca0.4Ce0.6Oy",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4NR01409J",
+   "gt_sample": "Ni/CeO2",
+   "sys_catalyst": "Ni/CeO2",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4RA02106A",
+   "gt_sample": "NCM",
+   "sys_catalyst": "NCM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4RA02106A",
+   "gt_sample": "NLM",
+   "sys_catalyst": "NLM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4RA02106A",
+   "gt_sample": "NNM",
+   "sys_catalyst": "NNM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4RA02106A",
+   "gt_sample": "NPM",
+   "sys_catalyst": "NPM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/D4RA02106A",
+   "gt_sample": "NSM",
+   "sys_catalyst": "NSM",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/d4ta04231j",
+   "gt_sample": "Ni33Ca33Al33",
+   "sys_catalyst": "Ni33Ca33Al33",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/d4ta04231j",
+   "gt_sample": "Ni44Ca22Al33",
+   "sys_catalyst": "Ni44Ca22Al33",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/d4ta04231j",
+   "gt_sample": "Ni55Ca11Al33",
+   "sys_catalyst": "Ni55Ca11Al33",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.1039/d4ta04231j",
+   "gt_sample": "Ni63Ca3Al33",
+   "sys_catalyst": "Ni63Ca3Al33",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal11040443",
+   "gt_sample": "Ni/CeSi",
+   "sys_catalyst": "Ni/CeSi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal11040443",
+   "gt_sample": "Ni/LaSi",
+   "sys_catalyst": "Ni/LaSi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal11040443",
+   "gt_sample": "Ni/MgSi",
+   "sys_catalyst": "Ni/MgSi",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal11040443",
+   "gt_sample": "Ni/Si",
+   "sys_catalyst": "Ni/Si",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal9040375",
+   "gt_sample": "Ni10Ce",
+   "sys_catalyst": "Ni10Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal9040375",
+   "gt_sample": "Ni20Ce",
+   "sys_catalyst": "Ni20Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal9040375",
+   "gt_sample": "Ni30Ce",
+   "sys_catalyst": "Ni30Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/catal9040375",
+   "gt_sample": "Ni5Ce",
+   "sys_catalyst": "Ni5Ce",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules26216506",
+   "gt_sample": "Ni-CP-V0.0",
+   "sys_catalyst": "Ni-CP-V0.0",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules26216506",
+   "gt_sample": "Ni-CP-V1.0",
+   "sys_catalyst": "Ni-CP-V1.0",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules26216506",
+   "gt_sample": "Ni-CP-V2.0",
+   "sys_catalyst": "Ni-CP-V2.0",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules26216506",
+   "gt_sample": "Ni-CP-V4.0",
+   "sys_catalyst": "Ni-CP-V4.0",
+   "similarity": 1.0
+  },
+  {
+   "doi": "https://doi.org/10.7503/cjcu20170348",
+   "gt_sample": "Ni/AC",
+   "sys_catalyst": "Ni/AC(a)",
+   "similarity": 0.8889
+  },
+  {
+   "doi": "https://doi.org/10.7503/cjcu20170348",
+   "gt_sample": "Ni/CNTs",
+   "sys_catalyst": "Ni/CNTs(b)",
+   "similarity": 0.9231
+  },
+  {
+   "doi": "https://doi.org/10.7503/cjcu20170348",
+   "gt_sample": "Ni/RGO",
+   "sys_catalyst": "Ni/RGO(c)",
+   "similarity": 0.9091
+  }
+ ],
+ "unmatched": [
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollow 10%Ni/CeO2",
+   "best_system": "hollow Ni/CeO2",
+   "best_similarity": 0.9231,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollow 15%Ni/CeO2",
+   "best_system": "hollow Ni/CeO2",
+   "best_similarity": 0.9231,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollow 20%Ni/CeO2",
+   "best_system": "hollow Ni/CeO2",
+   "best_similarity": 0.9231,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.cej.2024.155784",
+   "gt_sample": "hollow 30%Ni/CeO2",
+   "best_system": "hollow Ni/CeO2",
+   "best_similarity": 0.9231,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2024.115535",
+   "gt_sample": "Ni2.5CeOx",
+   "best_system": "Ni1.5CeOx",
+   "best_similarity": 0.8889,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2024.115716",
+   "gt_sample": "10Ni-0.1Ce/Al2(OH)3",
+   "best_system": "10Ni-0.1Ce/Al",
+   "best_similarity": 0.8462,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jcat.2024.115716",
+   "gt_sample": "10Ni/Al2(OH)3",
+   "best_system": "10Ni/Al(OH)3",
+   "best_similarity": 0.96,
+   "reason": "composition-mismatch"
+  },
+  {
+   "doi": "https://doi.org/10.1039/d4ta04231j",
+   "gt_sample": "Ni620Ca6Al33",
+   "best_system": "Ni60Ca6Al33",
+   "best_similarity": 0.9565,
+   "reason": "composition-mismatch"
+  }
+ ]
+}

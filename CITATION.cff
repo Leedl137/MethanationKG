@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use MethanationKG code, trained legend models, or datasets, please cite this work."
+title: "MethanationKG: A Multimodal Text-Vision Pipeline with Prospective Validation for CO2 Methanation Catalyst Literature Mining"
+version: "2.0.0"
+date-released: "2026-12-06"
+authors:
+  - family-names: "Li"
+    given-names: "Donglin"
+repository-code: "https://github.com/Leedl137/MethanationKG"
+license: "MIT"
+keywords:
+  - CO2 methanation
+  - catalysis informatics
+  - multimodal literature mining
+  - curve digitization
+  - legend detection
+  - knowledge graph

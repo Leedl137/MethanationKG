@@ -1,0 +1,365 @@
+{
+ "name": "MethanationKG Database Schema v1.1",
+ "record_model": "每条记录 = 催化剂 × 反应条件 的条目（Catalysis-Hub 惯例）",
+ "null_convention": "缺失值一律为 JSON null（不接受字符串空值）",
+ "field_count": 42,
+ "reserved_field_count": 3,
+ "schema_v1_1_note": "v1.1 在 schema 层新增 3 个预留字段（ghsv_basis / normalization_basis / metal_size_method），用于单位口径治理。这些字段当前未在数据文件中填充，仅作 schema 预留；下游 v1.1 数据回填后生效。",
+ "unit_conventions": {
+  "ghsv": "主口径为 ghsv_ml_g_h（mL/(g·h)，按催化剂质量归一）。原文以 L/(L·h) 或 L/h 体积口径报告的空速不做数值换算，原文值与单位说明保留在 ghsv_l_g_h_note 字段；其归一基准将由预留字段 ghsv_basis 标注。",
+  "rate_normalization": "速率类指标（如 TOF、比速率）的归一基准（按催化剂质量 / 按摩尔金属 / 按表面位点数）将由预留字段 normalization_basis 标注。",
+  "ni_size": "ni_size_nm 的测定方法（XRD 谢乐公式 / TEM 统计 / EXAFS / 化学吸附）将由预留字段 metal_size_method 标注；当前描述中 (XRD/TEM) 仅为常见来源提示。"
+ },
+ "fields": [
+  {
+   "name": "record_id",
+   "type": "str",
+   "unit": "",
+   "description": "记录唯一ID（自动派生）",
+   "merged_variants": []
+  },
+  {
+   "name": "paper_id",
+   "type": "int",
+   "unit": "",
+   "description": "语料内论文编号",
+   "merged_variants": []
+  },
+  {
+   "name": "doi",
+   "type": "str",
+   "unit": "",
+   "description": "论文 DOI",
+   "merged_variants": []
+  },
+  {
+   "name": "pdf_file",
+   "type": "str",
+   "unit": "",
+   "description": "语料 PDF 文件名",
+   "merged_variants": [
+    "pdf"
+   ]
+  },
+  {
+   "name": "catalyst_name",
+   "type": "str",
+   "unit": "",
+   "description": "催化剂名（归一化）",
+   "merged_variants": []
+  },
+  {
+   "name": "catalyst_name_original",
+   "type": "str",
+   "unit": "",
+   "description": "催化剂名（原文写法）",
+   "merged_variants": []
+  },
+  {
+   "name": "preparation_method",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "制备方法",
+   "merged_variants": [
+    "preparation_description"
+   ]
+  },
+  {
+   "name": "support",
+   "type": "str",
+   "unit": "",
+   "description": "载体（原文写法）",
+   "merged_variants": []
+  },
+  {
+   "name": "support_norm",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "载体（归一化）",
+   "merged_variants": []
+  },
+  {
+   "name": "promoter_1",
+   "type": "str",
+   "unit": "元素符号",
+   "description": "助剂1（元素符号）",
+   "merged_variants": []
+  },
+  {
+   "name": "promoter_1_content",
+   "type": "float",
+   "unit": "wt% 或 at%",
+   "description": "助剂1含量",
+   "merged_variants": []
+  },
+  {
+   "name": "promoter_2",
+   "type": "str",
+   "unit": "元素符号",
+   "description": "助剂2",
+   "merged_variants": []
+  },
+  {
+   "name": "promoter_2_content",
+   "type": "float",
+   "unit": "wt% 或 at%",
+   "description": "助剂2含量",
+   "merged_variants": []
+  },
+  {
+   "name": "ni_loading_wt_pct",
+   "type": "float",
+   "unit": "wt%",
+   "description": "Ni 负载量",
+   "merged_variants": []
+  },
+  {
+   "name": "bet_surface_m2g",
+   "type": "float",
+   "unit": "m²/g",
+   "description": "BET 比表面积",
+   "merged_variants": []
+  },
+  {
+   "name": "pore_volume_cm3g",
+   "type": "float",
+   "unit": "cm³/g",
+   "description": "孔容",
+   "merged_variants": []
+  },
+  {
+   "name": "pore_size_nm",
+   "type": "float",
+   "unit": "nm",
+   "description": "平均孔径",
+   "merged_variants": []
+  },
+  {
+   "name": "ni_size_nm",
+   "type": "float",
+   "unit": "nm",
+   "description": "Ni 粒径（XRD/TEM）",
+   "merged_variants": []
+  },
+  {
+   "name": "dispersion_pct",
+   "type": "float",
+   "unit": "%",
+   "description": "Ni 分散度（H₂ 化学吸附）",
+   "merged_variants": []
+  },
+  {
+   "name": "ni0_ratio_pct",
+   "type": "float",
+   "unit": "%",
+   "description": "Ni⁰ 占比（XPS）",
+   "merged_variants": []
+  },
+  {
+   "name": "degree_of_reduction_pct",
+   "type": "float",
+   "unit": "%",
+   "description": "还原度（H₂-TPR）",
+   "merged_variants": []
+  },
+  {
+   "name": "co2_desorption_umol_g",
+   "type": "float",
+   "unit": "μmol/g",
+   "description": "CO₂-TPD 脱附量",
+   "merged_variants": []
+  },
+  {
+   "name": "calcination_temperature_c",
+   "type": "float",
+   "unit": "°C",
+   "description": "焙烧温度",
+   "merged_variants": []
+  },
+  {
+   "name": "calcination_time_h",
+   "type": "float",
+   "unit": "h",
+   "description": "焙烧时长",
+   "merged_variants": []
+  },
+  {
+   "name": "reduction_temperature_c",
+   "type": "float",
+   "unit": "°C",
+   "description": "还原温度",
+   "merged_variants": []
+  },
+  {
+   "name": "temperature_c",
+   "type": "float",
+   "unit": "°C",
+   "description": "反应温度",
+   "merged_variants": []
+  },
+  {
+   "name": "pressure_mpa",
+   "type": "float",
+   "unit": "MPa",
+   "description": "反应压力",
+   "merged_variants": [
+    "pressure"
+   ]
+  },
+  {
+   "name": "ghsv_ml_g_h",
+   "type": "float",
+   "unit": "mL/(g·h)",
+   "description": "空速（按催化剂质量）",
+   "merged_variants": [
+    "ghsv",
+    "GHSV",
+    "ghsv_mL_g_h"
+   ]
+  },
+  {
+   "name": "ghsv_l_g_h_note",
+   "type": "str",
+   "unit": "",
+   "description": "若原文为 mL/(L·h) 口径则记录原文值与单位说明",
+   "merged_variants": [
+    "ghsv_l_g_h"
+   ]
+  },
+  {
+   "name": "h2_co2_ratio",
+   "type": "float",
+   "unit": "摩尔比",
+   "description": "H₂/CO₂ 进料比",
+   "merged_variants": []
+  },
+  {
+   "name": "catalyst_mass_g",
+   "type": "float",
+   "unit": "g",
+   "description": "催化剂装量",
+   "merged_variants": []
+  },
+  {
+   "name": "total_flow_rate_ml_min",
+   "type": "float",
+   "unit": "mL/min",
+   "description": "总流量",
+   "merged_variants": []
+  },
+  {
+   "name": "co2_conversion_percent",
+   "type": "float",
+   "unit": "%",
+   "description": "CO₂ 转化率",
+   "merged_variants": []
+  },
+  {
+   "name": "ch4_selectivity_percent",
+   "type": "float",
+   "unit": "%",
+   "description": "CH₄ 选择性",
+   "merged_variants": []
+  },
+  {
+   "name": "ch4_yield_percent",
+   "type": "float",
+   "unit": "%",
+   "description": "CH₄ 收率",
+   "merged_variants": []
+  },
+  {
+   "name": "co_selectivity_percent",
+   "type": "float",
+   "unit": "%",
+   "description": "CO 选择性",
+   "merged_variants": []
+  },
+  {
+   "name": "co_yield_percent",
+   "type": "float",
+   "unit": "%",
+   "description": "CO 收率",
+   "merged_variants": []
+  },
+  {
+   "name": "source",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "提取通道与迭代标记（|分隔）",
+   "merged_variants": [
+    "_source"
+   ]
+  },
+  {
+   "name": "page_num",
+   "type": "int",
+   "unit": "",
+   "description": "PDF 页码",
+   "merged_variants": [
+    "page"
+   ]
+  },
+  {
+   "name": "subpanel",
+   "type": "str",
+   "unit": "",
+   "description": "子图标识",
+   "merged_variants": []
+  },
+  {
+   "name": "curve_color",
+   "type": "str",
+   "unit": "",
+   "description": "曲线颜色（CV 通道）",
+   "merged_variants": []
+  },
+  {
+   "name": "quality_flag",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "物理一致性校验标记（;分隔）",
+   "merged_variants": []
+  },
+  {
+   "name": "ghsv_basis",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "【schema v1.1 预留字段，当前数据未填充】空速归一基准：per_cat_mass（按催化剂质量）/ per_bed_volume（按床层体积）/ unknown",
+   "enum": [
+    "per_cat_mass",
+    "per_bed_volume",
+    "unknown"
+   ],
+   "merged_variants": []
+  },
+  {
+   "name": "normalization_basis",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "【schema v1.1 预留字段，当前数据未填充】速率类指标归一基准：per_g_cat（每克催化剂）/ per_mol_metal（每摩尔金属）/ per_surface_site（每表面位点）/ unknown",
+   "enum": [
+    "per_g_cat",
+    "per_mol_metal",
+    "per_surface_site",
+    "unknown"
+   ],
+   "merged_variants": []
+  },
+  {
+   "name": "metal_size_method",
+   "type": "str",
+   "unit": "受控词表",
+   "description": "【schema v1.1 预留字段，当前数据未填充】金属粒径测定方法：XRD / TEM / EXAFS / chemisorption / unknown",
+   "enum": [
+    "XRD",
+    "TEM",
+    "EXAFS",
+    "chemisorption",
+    "unknown"
+   ],
+   "merged_variants": []
+  }
+ ],
+ "meta_note": "_meta 子对象存放提取过程与未规范化字段，不参与分析字段"
+}

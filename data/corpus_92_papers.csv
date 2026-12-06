@@ -1,0 +1,93 @@
+paper_id,year,split,journal,doi,gt_records,d4_records
+1,2024,2024 Test,International Journal of Hydrogen Energy,10.1016/j.ijhydene.2024.07.302,32,366
+2,2024,2024 Test,"Angew.Chem. Int.Ed.2024,63,e202317669",10.1002/anie.202317669,7,109
+3,2024,2024 Test,International Journal of Hydrogen Energy,10.1016/j.ijhydene.2024.06.284,28,304
+4,2024,2024 Test,International Journal of Hydrogen Energy,10.1016/j.ijhydene.2024.04.060,26,231
+5,2024,2024 Test,Chemical Engineering Journal,10.1016/j.cej.2024.149471,50,297
+6,2024,2024 Test,Journal of CO2 Utilization,10.1016/j.jcou.2024.102678,28,213
+7,2023,Pre-2024 Train,Journal of Environmental Chemical Engineering,10.1016/j.jece.2023.110331,42,907
+8,2023,Pre-2024 Train,Journal of Catalysis,10.1016/j.jcat.2023.115129,44,727
+9,2022,Pre-2024 Train,Applied Materials Today,10.1016/j.apmt.2022.101577,75,745
+10,2023,Pre-2024 Train,Fuel,10.1016/j.fuel.2022.127309,12,222
+11,2022,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2022.121500,44,454
+12,2023,Pre-2024 Train,Fuel,10.1016/j.fuel.2022.126369,21,159
+13,2022,Pre-2024 Train,Chemical Engineering Journal,10.1016/j.cej.2022.137031,14,38
+14,2023,Pre-2024 Train,International journal of hydrogen energy,10.1016/j.ijhydene.2022.10.054,24,696
+15,2022,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2022.121836,15,900
+16,2022,Pre-2024 Train,Journal of CO2 Utilization,10.1016/j.jcou.2022.101983,25,123
+17,2021,Pre-2024 Train,Fuel,10.1016/j.fuel.2021.121388,31,420
+18,2021,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2020.119581,14,107
+19,2021,Pre-2024 Train,"Ind. Eng. Chem. Res. 2021, 60, 12235−12243",10.1021/acs.iecr.1c01953,10,177
+20,2021,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2020.119562,28,561
+21,2021,Pre-2024 Train,Applied Catalysis B Environmental297,10.1016/j.apcatb.2021.120454,16,84
+22,2022,Pre-2024 Train,Journal of Energy Chemistry,10.1016/j.jechem.2022.04.003,18,660
+23,2021,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2021.120206,32,394
+24,2020,Pre-2024 Train,Journal of CO2 Utilization,10.1016/j.jcou.2020.01.016,72,557
+25,2020,Pre-2024 Train,Waste Management,10.1016/j.wasman.2020.04.014,18,37
+26,2019,Pre-2024 Train,Applied Surface Science,10.1016/j.apsusc.2019.03.217,24,871
+27,2019,Pre-2024 Train,"ACS Sustainable Chem. Eng. 2019, 7, 14647−146",10.1021/acssuschemeng.9b02563,56,457
+28,2018,Pre-2024 Train,International Journal of Hydrogen Energy43,10.1016/j.ijhydene.2017.12.082,30,596
+29,2016,Pre-2024 Train,Journal of CO2 Utilization,10.1016/j.jcou.2016.07.010,36,938
+30,2024,2024 Test,Applied Surface Science,10.1016/j.apsusc.2023.158945,48,426
+31,2023,Pre-2024 Train,International Journal of Hydrogen Energy48,10.1016/j.ijhydene.2022.11.011,36,517
+32,2019,Pre-2024 Train,Fuel,10.1016/j.fuel.2019.115654,102,2312
+33,2019,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2018.11.024,16,296
+34,2015,Pre-2024 Train,Journal of Natural Gas Science and Engineerin,10.1016/j.jngse.2015.09.066,33,979
+35,2021,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2020.119564,40,336
+36,2014,Pre-2024 Train,"RSC Adv., 2014,4, 64617-64624",10.1039/C4RA12861C,20,389
+37,2019,Pre-2024 Train,"Catalysts 2019, 9, 375",10.3390/catal9040375,28,959
+38,2020,Pre-2024 Train,"ACS Sustainable Chem. Eng. 2020, 8, 6753−6766",10.1021/acssuschemeng.0c01148,12,1054
+39,2021,Pre-2024 Train,"Molecules 2021, 26, 6506.",10.3390/molecules26216506,20,152
+40,2022,Pre-2024 Train,Fuel317,10.1016/j.fuel.2021.122829,24,146
+41,2022,Pre-2024 Train,"ChemistrySelect2022,7,e202200113",10.1002/slct.202200113,30,346
+42,2019,Pre-2024 Train,International Journal of Hydrogen Energy44,10.1016/j.ijhydene.2019.02.129,28,2492
+43,2020,Pre-2024 Train,Journal of Energy Chemistry,10.1016/j.jechem.2019.08.024,28,102
+44,2023,Pre-2024 Train,Journal of Environmental Chemical Engineering,10.1016/j.jece.2023.109538,27,389
+45,2020,Pre-2024 Train,Journal of the Energy Institute,10.1016/j.joei.2019.05.009,89,1188
+46,2021,Pre-2024 Train,"Catalysts 2021, 11, 443",10.3390/catal11040443,48,380
+47,2021,Pre-2024 Train,Journal of Industrial and Engineering Chemist,10.1016/j.jiec.2021.05.026,56,905
+48,2022,Pre-2024 Train,Catalysis Communications,10.1016/j.catcom.2022.106437,16,7
+49,2018,Pre-2024 Train,Applied Catalysis A General,10.1016/j.apcata.2017.10.012,55,523
+50,2024,2024 Test,"ACSAppl.NanoMater.2024,7,2190−2199",10.1021/acsanm.3c05492,5,625
+51,2018,Pre-2024 Train,"Energy Fuels 2018, 32, 3681−3689",10.1021/acs.energyfuels.7b03826,24,496
+52,2023,Pre-2024 Train,"Energy Technol. 2023, 11, 2201526",10.1002/ente.202201526,25,405
+53,2023,Pre-2024 Train,"EnergyFuels2023,37,3865−3874",10.1021/acs.energyfuels.2c03701,20,326
+54,2018,Pre-2024 Train,"Nanoscale, 2018, 10, 14207-14219",10.1039/C8NR03882A,45,177
+55,2024,2024 Test,"Ind.Eng.Chem.Res.2024,63,17103−17111",10.1021/acs.iecr.4c02490,20,343
+56,2024,2024 Test,"ACS SustainableChem.Eng.2024,12,14771−14783",10.1021/acssuschemeng.4c05125,20,282
+57,2025,Unassigned,Fuel,10.1016/j.fuel.2024.133137,10,158
+58,2024,2024 Test,Scientific Reports,10.1038/s41598-024-73848-0,72,626
+59,2023,Pre-2024 Train,Scientific Reports,10.1038/s41598-023-31958-1,28,381
+60,2022,Pre-2024 Train,"ACS Catal.2022,12,10587−10602",10.1021/acscatal.2c02535,21,290
+61,2024,2024 Test,Chemical Engineering Journal,10.1016/j.cej.2024.152937,54,160
+62,2024,2024 Test,Chemical Engineering Journal,10.1016/j.cej.2024.155784,70,140
+63,2021,Pre-2024 Train,Journal of Energy Chemistry,10.1016/j.jechem.2020.11.011,28,261
+64,2024,2024 Test,"ChemSusChem2025,18,e202401514",10.1002/cssc.202401514,12,30
+65,2024,2024 Test,Fuel,10.1016/j.fuel.2024.131998,44,356
+66,2022,Pre-2024 Train,Applied Catalysis B Environmental,10.1016/j.apcatb.2022.121715,45,566
+67,2019,Pre-2024 Train,Journal of CO2 Utilization,10.1016/j.jcou.2019.08.020,30,506
+68,2020,Pre-2024 Train,"Inorg.Chem.2020,59,5781−5790",10.1021/acs.inorgchem.0c00600,12,88
+69,2017,Pre-2024 Train,Chemical Journal of Chinese Universities 2017,10.7503/cjcu20170348,21,465
+70,2025,Unassigned,Fuel,10.1016/j.fuel.2024.133034,22,562
+71,2025,Unassigned,Fuel,10.1016/j.fuel.2024.132962,20,333
+72,2024,2024 Test,"J. Mater. Chem. A, 2024, 12, 26820-26832",10.1039/d4ta04231j,25,216
+73,2024,2024 Test,Journal of Catalysis,10.1016/j.jcat.2024.115716,22,160
+74,2024,2024 Test,Chemical Engineering Journal,10.1016/j.cej.2024.154111,7,378
+75,2024,2024 Test,Environmental Technology & Innovation,10.1016/j.eti.2024.103713,12,320
+76,2024,2024 Test,"ACS Appl.Mater. Interfaces2024,16,34936−34946",10.1021/acsami.4c04124,24,170
+77,2024,2024 Test,"RSC Adv., 2024, 14, 20240-20253",10.1039/D4RA02106A,75,389
+78,2024,2024 Test,"Ind.Eng.Chem.Res.2024,63,10172−10183",10.1021/acs.iecr.4c01069,16,198
+79,2024,2024 Test,International Journal of Hydrogen Energy,10.1016/j.ijhydene.2024.05.258,12,476
+80,2024,2024 Test,Journal of Catalysis,10.1016/j.jcat.2024.115535,12,144
+81,2024,2024 Test,"Nanoscale, 2024, 16, 11096-11108",10.1039/D4NR01409J,72,538
+82,2024,2024 Test,Chemical Engineering Journal,10.1016/j.cej.2024.151671,42,945
+83,2024,2024 Test,Journal of Environmental Chemical Engineering,10.1016/j.jece.2024.112606,40,890
+84,2024,2024 Test,"Ind.Eng.Chem.Res.2024,63,6469−6479",10.1021/acs.iecr.4c00204,32,108
+85,2024,2024 Test,"ChemSusChem2024,17,e202400310",10.1002/cssc.202400310,23,55
+86,2024,2024 Test,Fuel365,10.1016/j.fuel.2024.131162,27,382
+87,2024,2024 Test,International Journal of Hydrogen Energy,10.1016/j.ijhydene.2023.08.216,14,309
+88,2024,2024 Test,International Journal of Hydrogen Energy,10.1016/j.ijhydene.2023.10.095,21,126
+89,2024,2024 Test,Fuel,10.1016/j.fuel.2023.130467,15,153
+90,2024,2024 Test,"Small  2024, 20, 2308193",10.1002/smll.202308193,14,249
+91,2023,Pre-2024 Train,Journal of Environmental Chemical Engineering,10.1016/j.jece.2023.111109,30,866
+92,2023,Pre-2024 Train,Journal of Catalysis,10.1016/j.jcat.2023.07.021,25,36
